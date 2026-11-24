@@ -1,0 +1,21 @@
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Training datasets
+datasets/
+
+# Training results and checkpoints
+runs/
+
+# AI model weights
+*.pt
+
+# Temporary files
+*.log
+.DS_Store
+
+# VS Code local settings
+.vscode/
