@@ -1,0 +1,14 @@
+
+text,label,source_type,source_name,source_id,group_id,reviewed
+"Python programming tutorial explaining variables and loops",educational,manual,project_examples,manual_001,python_basics,true
+"Mathematics lesson explaining quadratic equations",educational,manual,project_examples,manual_002,quadratic_equations,true
+"Lecture explaining machine learning concepts",educational,manual,project_examples,manual_003,machine_learning,true
+"Funny gaming moments and comedy videos",entertainment,manual,project_examples,manual_004,gaming_comedy,true
+"Movie trailers and celebrity gossip",entertainment,manual,project_examples,manual_005,movie_gossip,true
+"Music performances and entertainment clips",entertainment,manual,project_examples,manual_006,music_performance,true
+"Online Pomodoro timer for focused study sessions",focus_support,manual,project_examples,manual_007,pomodoro_timer,true
+"Student task planner with daily study goals",focus_support,manual,project_examples,manual_008,study_planner,true
+"Productivity dashboard for tracking daily tasks",focus_support,manual,project_examples,manual_009,productivity_dashboard,true
+"Webpage with no title or meaningful description",uncertain,manual,project_examples,manual_010,missing_information,true
+"Random webpage with unclear content and purpose",uncertain,manual,project_examples,manual_011,unclear_content,true
+"Page containing unrelated words without context",uncertain,manual,project_examples,manual_012,ambiguous_text,true

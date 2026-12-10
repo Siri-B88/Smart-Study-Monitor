@@ -1,0 +1,17 @@
+text,label,source_type,source_name,source_id,group_id,reviewed
+Website that creates personalized weekly study schedules,focus_support,manual,classification_boundary_examples,FS001,study_timetable,true
+Application that organizes assignments by deadline,focus_support,manual,classification_boundary_examples,FS002,assignment_manager,true
+Tool for planning daily revision sessions,focus_support,manual,classification_boundary_examples,FS003,daily_revision_planning,true
+Website that tracks individual study goals,focus_support,manual,classification_boundary_examples,FS004,study_goal_tracking,true
+Digital planner for managing examination preparation,focus_support,manual,classification_boundary_examples,FS005,exam_preparation_planning,true
+Application that schedules focused study intervals,focus_support,manual,classification_boundary_examples,FS006,focused_study_scheduling,true
+Platform for organizing lecture notes and revision tasks,focus_support,manual,classification_boundary_examples,FS007,lecture_revision_organization,true
+Tool that generates a personalized study timetable,focus_support,manual,classification_boundary_examples,FS008,personalized_timetable_generation,true
+Website offering free casual puzzle games,entertainment,manual,classification_boundary_examples,CB_ENT_001,casual_puzzle_games,true
+Platform for playing online arcade games,entertainment,manual,classification_boundary_examples,CB_ENT_002,online_arcade_games,true
+Browser-based games designed for casual entertainment,entertainment,manual,classification_boundary_examples,CB_ENT_003,browser_casual_games,true
+Website featuring daily word and logic puzzles,entertainment,manual,classification_boundary_examples,CB_ENT_004,word_logic_puzzles,true
+Online collection of free multiplayer games,entertainment,manual,classification_boundary_examples,CB_ENT_005,multiplayer_games,true
+Platform featuring casual games and player challenges,entertainment,manual,classification_boundary_examples,CB_ENT_006,casual_game_challenges,true
+Website offering interactive entertainment games,entertainment,manual,classification_boundary_examples,CB_ENT_007,interactive_entertainment_games,true
+Free online gaming portal featuring puzzle challenges,entertainment,manual,classification_boundary_examples,CB_ENT_008,online_puzzle_challenges,true

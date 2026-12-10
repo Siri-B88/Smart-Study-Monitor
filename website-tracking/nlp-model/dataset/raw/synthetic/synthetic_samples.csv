@@ -1,0 +1,14 @@
+
+text,label,source_type,source_name,source_id,group_id,reviewed
+"Step by step guide to learning Java programming",educational,synthetic,reviewed_synthetic,SYN001,java_learning,true
+"Video explaining calculus with worked examples",educational,synthetic,reviewed_synthetic,SYN002,calculus_video,true
+"Beginner tutorial about database management systems",educational,synthetic,reviewed_synthetic,SYN003,database_tutorial,true
+"Online multiplayer game highlights and funny reactions",entertainment,synthetic,reviewed_synthetic,SYN004,game_highlights,true
+"Comedy sketches and funny short videos",entertainment,synthetic,reviewed_synthetic,SYN005,comedy_sketches,true
+"Celebrity interviews and movie reviews",entertainment,synthetic,reviewed_synthetic,SYN006,celebrity_interviews,true
+"Website providing a study timetable generator",focus_support,synthetic,reviewed_synthetic,SYN007,study_timetable,true
+"Application for managing assignments and deadlines",focus_support,synthetic,reviewed_synthetic,SYN008,assignment_manager,true
+"Dashboard showing daily productivity and focus time",focus_support,synthetic,reviewed_synthetic,SYN009,focus_dashboard,true
+"Website displays an empty page without readable content",uncertain,synthetic,reviewed_synthetic,SYN010,empty_page,true
+"Page title contains unrelated words without context",uncertain,synthetic,reviewed_synthetic,SYN011,unrelated_words,true
+"Webpage description is missing and purpose is unknown",uncertain,synthetic,reviewed_synthetic,SYN012,missing_description,true

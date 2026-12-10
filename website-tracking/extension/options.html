@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Smart Study Monitor – Settings</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="options">
+  <h1>Smart Study Monitor – Settings &amp; privacy</h1>
+
+  <section class="note">
+    <h2>What this extension records</h2>
+    <ul>
+      <li>Only while a study session you started is running and the browser window is focused.</li>
+      <li>Per website <strong>domain</strong>: predicted category and seconds spent. Full URLs, page contents, keystrokes and passwords are never read or stored.</li>
+      <li>The active tab's <strong>title</strong> is sent to your local API (this computer only) to predict its category. It is not stored anywhere. You can switch this off below.</li>
+      <li>Incognito windows, browser pages and excluded domains are never tracked.</li>
+    </ul>
+  </section>
+
+  <form id="form">
+    <label>Local API address
+      <input id="apiBase" type="text" placeholder="http://127.0.0.1:8000" required>
+    </label>
+    <label class="check">
+      <input id="sendTitles" type="checkbox"> Send page titles to the local API for classification
+    </label>
+    <label>Pause counting after this many seconds without keyboard/mouse input (60–3600)
+      <input id="idleSeconds" type="number" min="60" max="3600" step="1" required>
+    </label>
+    <label>Never track these domains (one per line)
+      <textarea id="excluded" rows="5" placeholder="mybank.com"></textarea>
+    </label>
+    <label>Always use this category for a domain (<code>domain=category</code>, one per line;
+      categories: educational, entertainment, focus_support, uncertain)
+      <textarea id="overrides" rows="5" placeholder="youtube.com=entertainment"></textarea>
+    </label>
+    <button type="submit">Save</button>
+    <span id="saved" class="muted" hidden>Saved.</span>
+    <p id="error" class="error" hidden></p>
+  </form>
+
+  <section>
+    <h2>Your data</h2>
+    <p>Clears session totals and any records not yet uploaded from this browser. Data already
+      sent to the local API can be deleted from the Study Dashboard.</p>
+    <button id="clear" class="danger" type="button">Clear local data</button>
+    <span id="cleared" class="muted" hidden>Cleared.</span>
+  </section>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

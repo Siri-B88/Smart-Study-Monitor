@@ -1,0 +1,10 @@
+{
+  "name": "smart-study-monitor-extension",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/core.test.js tests/settings.test.js tests/background.test.js",
+    "test:live": "node --test tests/background.test.js",
+    "test:e2e": "node tests/e2e/run_e2e.mjs"
+  }
+}

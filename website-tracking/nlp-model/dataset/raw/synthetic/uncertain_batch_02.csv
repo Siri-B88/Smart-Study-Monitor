@@ -1,0 +1,12 @@
+
+text,label,source_type,source_name,source_id,group_id,reviewed
+"Page title says welcome but provides no other information",uncertain,synthetic,curated_batch_02,UNC001,generic_welcome,false
+"Webpage contains a short phrase with no identifiable topic",uncertain,synthetic,curated_batch_02,UNC002,topicless_phrase,false
+"Page displays mixed unrelated keywords without explanation",uncertain,synthetic,curated_batch_02,UNC003,mixed_keywords,false
+"Website description contains incomplete and confusing sentences",uncertain,synthetic,curated_batch_02,UNC004,incomplete_description,false
+"Video page has no title or description to identify its content",uncertain,synthetic,curated_batch_02,UNC005,unidentified_video,false
+"Webpage shows only a number without surrounding context",uncertain,synthetic,curated_batch_02,UNC006,isolated_number,false
+"Page contains an unclear message with no identifiable purpose",uncertain,synthetic,curated_batch_02,UNC007,unclear_message,false
+"Website metadata includes only a generic word such as home",uncertain,synthetic,curated_batch_02,UNC008,generic_metadata,false
+"Text snippet is too short to determine the webpage topic",uncertain,synthetic,curated_batch_02,UNC009,short_snippet,false
+"Page title and description provide conflicting topic clues",uncertain,synthetic,curated_batch_02,UNC010,conflicting_clues,false

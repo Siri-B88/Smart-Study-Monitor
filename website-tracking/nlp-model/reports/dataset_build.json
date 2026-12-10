@@ -1,0 +1,43 @@
+{
+  "files": [
+    "public/hf_multilabel_web_titles.csv",
+    "manual/ai_assistant_examples.csv",
+    "manual/classification_boundary_examples.csv",
+    "manual/domain_override_examples.csv",
+    "manual/manual_samples.csv",
+    "manual/original_bert_examples.csv",
+    "synthetic/educational_batch_02.csv",
+    "synthetic/entertainment_batch_02.csv",
+    "synthetic/focus_support_batch_02.csv",
+    "synthetic/synthetic_samples.csv",
+    "synthetic/title_style_batch_03.csv",
+    "synthetic/uncertain_batch_02.csv"
+  ],
+  "rows_loaded": 237,
+  "rejected": [
+    "B3_FOC_025"
+  ],
+  "exact_duplicates_dropped": [],
+  "unreviewed": [],
+  "summary": {
+    "total": 236,
+    "reviewed": 236,
+    "by_label": {
+      "educational": 55,
+      "entertainment": 65,
+      "focus_support": 61,
+      "uncertain": 55
+    },
+    "groups_by_label": {
+      "educational": 47,
+      "entertainment": 51,
+      "focus_support": 34,
+      "uncertain": 31
+    },
+    "by_source_type": {
+      "synthetic": 119,
+      "manual": 68,
+      "public": 49
+    }
+  }
+}

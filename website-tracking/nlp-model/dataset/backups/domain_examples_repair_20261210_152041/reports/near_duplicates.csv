@@ -1,0 +1,13 @@
+id_a,id_b,similarity,same_group,same_label,text_a,text_b
+manual_012,SYN011,0.887,True,True,Page containing unrelated words without context,Page title contains unrelated words without context
+PUB_MLW_04254,ORIGINAL_019,0.885,True,True,Untitled,Untitled page
+PUB_MLW_04254,PUB_MLW_16197,0.826,True,True,Untitled,Untitled - SNG
+manual_004,ORIGINAL_008,0.761,True,True,Funny gaming moments and comedy videos,Funny gaming moments
+PUB_MLW_01838,PUB_MLW_03829,0.732,True,True,404 Not Found,Page not found
+PUB_MLW_16197,ORIGINAL_019,0.731,True,True,Untitled - SNG,Untitled page
+manual_007,ORIGINAL_011,0.697,True,True,Online Pomodoro timer for focused study sessions,Pomodoro study timer
+manual_009,SYN009,0.691,True,True,Productivity dashboard for tracking daily tasks,Dashboard showing daily productivity and focus time
+FS002,SYN008,0.683,True,True,Application that organizes assignments by deadline,Application for managing assignments and deadlines
+FS001,FOC006,0.634,True,True,Website that creates personalized weekly study schedules,Website that generates personalized weekly revision plans
+AI010,AI014,0.63,False,False,AI Assistant - Write Comedy Jokes,AI Assistant
+AI004,ORIGINAL_005,0.623,False,True,AI Tutor - Explain Data Structures,Data structures and algorithms explained

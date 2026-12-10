@@ -1,0 +1,179 @@
+source_id,decision,label,group_id,reviewer,review_date,notes
+PUB_MLW_00072,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_00102,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_00266,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_00432,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_00925,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_01838,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_01909,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_02029,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_02252,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_02875,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_03829,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_03935,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_04068,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_04254,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_04874,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_04906,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_05129,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_05540,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_06633,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_08209,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_09198,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_12377,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_14215,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_14282,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_16197,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_19310,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_19311,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_19946,approve,,standup_comedy,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+PUB_MLW_25540,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_27704,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_27835,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_30223,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_30582,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_30798,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_32328,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_33336,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_33629,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_34006,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_35041,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_36820,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_41094,approve,,music_album_review,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+PUB_MLW_42496,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_43386,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_44064,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_44791,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_46244,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_46420,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_46493,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+PUB_MLW_48429,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ORIGINAL_019,approve,,pub_untitled,claude-ai-assistant,2026-11-29,near-duplicate of public 'Untitled' (cos 0.89)
+EDU001,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+EDU002,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+EDU003,approve,,original_group_005,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+EDU004,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+EDU005,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+EDU006,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+EDU007,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+EDU008,approve,,database_tutorial,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+EDU009,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+EDU010,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ENT001,approve,,movie_gossip,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+ENT002,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ENT003,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ENT004,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ENT005,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ENT006,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ENT007,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ENT008,approve,,celebrity_interviews,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+ENT009,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+ENT010,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FOC001,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FOC002,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FOC003,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FOC004,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FOC005,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FOC006,approve,,study_timetable,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+FOC007,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FOC008,approve,,productivity_dashboard,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+FOC009,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FOC010,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+SYN009,approve,,productivity_dashboard,claude-ai-assistant,2026-11-29,group merged with related topic
+SYN010,approve,,missing_information,claude-ai-assistant,2026-11-29,group merged with related topic
+SYN011,approve,,ambiguous_text,claude-ai-assistant,2026-11-29,near-duplicate of manual_012 (cos 0.89)
+SYN012,approve,,missing_information,claude-ai-assistant,2026-11-29,group merged with related topic
+B3_EDU_001,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_002,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_003,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_004,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_005,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_006,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_007,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_008,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_009,approve,,original_group_005,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_EDU_010,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_011,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_012,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_013,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_014,approve,,calculus_video,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_EDU_015,approve,,machine_learning,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_EDU_016,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_EDU_017,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_001,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_002,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_003,approve,,cricket_highlights,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_ENT_004,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_005,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_006,approve,,music_performance,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_ENT_007,approve,,original_group_009,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_ENT_008,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_009,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_010,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_011,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_012,approve,,b3_memes,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_ENT_013,approve,,music_performance,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_ENT_014,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_015,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_ENT_016,approve,,standup_comedy,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_001,approve,,pomodoro_timer,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_002,approve,,assignment_manager,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_003,approve,,study_planner,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_004,approve,,pub_habit_tracker,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_005,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_006,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_007,approve,,original_group_015,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_008,approve,,academic_kanban,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_009,approve,,flashcard_organizer,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_010,approve,,student_calendar,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_011,approve,,assignment_manager,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_012,approve,,website_blocker,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_013,approve,,learning_checklist,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_014,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_015,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_016,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_017,approve,,subject_time_tracker,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_018,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_019,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_020,approve,,original_group_015,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_021,approve,,study_timetable,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_022,approve,,study_session_tracker,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_023,approve,,b3_knowledge_base,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_024,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_025,reject,,,claude-ai-assistant,2026-11-29,Motivational quote page is not a study tool; primary purpose ambiguous between focus_support and uncertain
+B3_FOC_026,approve,,website_blocker,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_FOC_027,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_FOC_028,approve,,study_break_reminders,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_UNC_001,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_UNC_002,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_UNC_003,approve,,pub_untitled,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_UNC_004,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_UNC_005,approve,,pub_interstitial,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+B3_UNC_006,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+B3_UNC_007,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+UNC001,approve,,pub_welcome_title,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+UNC002,approve,,unclear_content,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+UNC003,approve,,ambiguous_text,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+UNC004,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+UNC005,approve,,missing_information,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+UNC006,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+UNC007,approve,,unclear_content,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+UNC008,approve,,pub_home_title,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+UNC009,approve,,unclear_content,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md; group merged with related topic
+UNC010,approve,,,claude-ai-assistant,2026-11-29,label confirmed against label_guidelines.md
+FS001,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+FS002,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+FS003,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+FS004,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+FS005,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+FS006,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+FS007,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+FS008,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+CB_ENT_001,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+CB_ENT_002,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+CB_ENT_003,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+CB_ENT_004,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+CB_ENT_005,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+CB_ENT_006,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+CB_ENT_007,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.
+CB_ENT_008,approve,,,user-confirmed,2026-12-08,Label and group assignment confirmed by user; AI-assisted boundary example.

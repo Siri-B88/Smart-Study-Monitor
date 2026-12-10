@@ -1,0 +1,211 @@
+{
+  "model_name": "google-bert/bert-base-uncased",
+  "labels": [
+    "educational",
+    "entertainment",
+    "focus_support",
+    "uncertain"
+  ],
+  "pooling": "attention_mask_mean",
+  "max_length": 128,
+  "embedding_dim": 768,
+  "bert_frozen": true,
+  "classifier": "LogisticRegression(class_weight=balanced)",
+  "selected_params": {
+    "C": 0.01,
+    "standard_scaler": true
+  },
+  "cv_results": [
+    {
+      "C": 0.01,
+      "scale": true,
+      "macro_f1_mean": 0.9575254088876379,
+      "macro_f1_std": 0.020724706038977074,
+      "fold_scores": [
+        0.9202,
+        0.9495,
+        0.9721,
+        0.9737,
+        0.9721
+      ]
+    },
+    {
+      "C": 0.1,
+      "scale": true,
+      "macro_f1_mean": 0.9522450511305,
+      "macro_f1_std": 0.025016985223455846,
+      "fold_scores": [
+        0.9202,
+        0.9231,
+        0.9721,
+        0.9737,
+        0.9721
+      ]
+    },
+    {
+      "C": 1.0,
+      "scale": true,
+      "macro_f1_mean": 0.9522450511305,
+      "macro_f1_std": 0.025016985223455846,
+      "fold_scores": [
+        0.9202,
+        0.9231,
+        0.9721,
+        0.9737,
+        0.9721
+      ]
+    },
+    {
+      "C": 10.0,
+      "scale": true,
+      "macro_f1_mean": 0.9522450511305,
+      "macro_f1_std": 0.025016985223455846,
+      "fold_scores": [
+        0.9202,
+        0.9231,
+        0.9721,
+        0.9737,
+        0.9721
+      ]
+    },
+    {
+      "C": 0.1,
+      "scale": false,
+      "macro_f1_mean": 0.9522158113644181,
+      "macro_f1_std": 0.01967550914063782,
+      "fold_scores": [
+        0.9202,
+        0.9495,
+        0.9721,
+        0.9737,
+        0.9456
+      ]
+    },
+    {
+      "C": 1.0,
+      "scale": false,
+      "macro_f1_mean": 0.9522158113644181,
+      "macro_f1_std": 0.01967550914063782,
+      "fold_scores": [
+        0.9202,
+        0.9495,
+        0.9721,
+        0.9737,
+        0.9456
+      ]
+    },
+    {
+      "C": 10.0,
+      "scale": false,
+      "macro_f1_mean": 0.9522158113644181,
+      "macro_f1_std": 0.01967550914063782,
+      "fold_scores": [
+        0.9202,
+        0.9495,
+        0.9721,
+        0.9737,
+        0.9456
+      ]
+    },
+    {
+      "C": 100.0,
+      "scale": false,
+      "macro_f1_mean": 0.9522158113644181,
+      "macro_f1_std": 0.01967550914063782,
+      "fold_scores": [
+        0.9202,
+        0.9495,
+        0.9721,
+        0.9737,
+        0.9456
+      ]
+    },
+    {
+      "C": 100.0,
+      "scale": true,
+      "macro_f1_mean": 0.9416894955749443,
+      "macro_f1_std": 0.01931487941174993,
+      "fold_scores": [
+        0.9202,
+        0.9231,
+        0.9459,
+        0.9737,
+        0.9456
+      ]
+    },
+    {
+      "C": 0.01,
+      "scale": false,
+      "macro_f1_mean": 0.9412833331099584,
+      "macro_f1_std": 0.02583644206339103,
+      "fold_scores": [
+        0.9213,
+        0.9201,
+        0.9721,
+        0.9737,
+        0.9192
+      ]
+    }
+  ],
+  "confidence_threshold": 0.3,
+  "confidence_threshold_table": [
+    {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accuracy_above": 0.9568
+    },
+    {
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accuracy_above": 0.9568
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9892,
+      "accuracy_above": 0.9617
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.973,
+      "accuracy_above": 0.9667
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9351,
+      "accuracy_above": 0.9884
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9081,
+      "accuracy_above": 0.994
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.8649,
+      "accuracy_above": 1.0
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.8324,
+      "accuracy_above": 1.0
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.7946,
+      "accuracy_above": 1.0
+    }
+  ],
+  "confidence_note": "max predicted probability; uncalibrated, flags low-confidence only",
+  "train_examples": 185,
+  "train_groups": 127,
+  "train_sha256": "5cdfe31c9d9300f71fb5b9667e09984359381fe36567e0aa40d7768dd1912b14",
+  "master_sha256": "f68980623b7b99a810377d32578862e2143bba57a8278643a273be3bba0d98cd",
+  "random_seed": 42,
+  "trained_at": "2026-12-08T16:16:39+00:00",
+  "versions": {
+    "python": "3.13.7",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.24.1",
+    "scikit-learn": "1.9.1"
+  }
+}

@@ -1,0 +1,17 @@
+﻿text,label,source_type,source_name,source_id,group_id,reviewed
+"ChatGPT - Explain Binary Search",educational,manual,ai_assistant_examples,AI001,ai_binary_search,true
+"ChatGPT - Learn Java OOP Concepts",educational,manual,ai_assistant_examples,AI002,ai_java_oop,true
+"ChatGPT - Understand Machine Learning",educational,manual,ai_assistant_examples,AI003,ai_machine_learning,true
+"AI Tutor - Explain Data Structures",educational,manual,ai_assistant_examples,AI004,ai_data_structures,true
+"ChatGPT - Create My Study Timetable",focus_support,manual,ai_assistant_examples,AI005,ai_study_timetable,true
+"ChatGPT - Organize Daily Tasks",focus_support,manual,ai_assistant_examples,AI006,ai_daily_tasks,true
+"AI Assistant - Track Project Progress",focus_support,manual,ai_assistant_examples,AI007,ai_project_tracking,true
+"ChatGPT - Plan My Study Session",focus_support,manual,ai_assistant_examples,AI008,ai_study_session,true
+"ChatGPT - Generate Funny Stories",entertainment,manual,ai_assistant_examples,AI009,ai_funny_stories,true
+"AI Assistant - Write Comedy Jokes",entertainment,manual,ai_assistant_examples,AI010,ai_comedy_jokes,true
+"ChatGPT - Create a Funny Quiz",entertainment,manual,ai_assistant_examples,AI011,ai_funny_quiz,true
+"AI Chat - Entertainment Stories",entertainment,manual,ai_assistant_examples,AI012,ai_entertainment_stories,true
+"ChatGPT",uncertain,manual,ai_assistant_examples,AI013,ai_generic_title,true
+"AI Assistant",uncertain,manual,ai_assistant_examples,AI014,ai_generic_assistant,true
+"New Chat",uncertain,manual,ai_assistant_examples,AI015,ai_new_chat,true
+"Untitled Conversation",uncertain,manual,ai_assistant_examples,AI016,ai_untitled_conversation,true

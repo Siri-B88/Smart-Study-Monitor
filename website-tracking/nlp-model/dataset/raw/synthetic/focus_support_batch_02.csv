@@ -1,0 +1,12 @@
+
+text,label,source_type,source_name,source_id,group_id,reviewed
+"App that blocks distracting websites during study hours",focus_support,synthetic,curated_batch_02,FOC001,website_blocker,false
+"Digital calendar for organizing college classes and assignments",focus_support,synthetic,curated_batch_02,FOC002,student_calendar,false
+"Study session tracker recording focused work intervals",focus_support,synthetic,curated_batch_02,FOC003,study_session_tracker,false
+"Application that reminds students to take scheduled study breaks",focus_support,synthetic,curated_batch_02,FOC004,study_break_reminders,false
+"Kanban board for tracking academic projects and homework",focus_support,synthetic,curated_batch_02,FOC005,academic_kanban,false
+"Website that generates personalized weekly revision plans",focus_support,synthetic,curated_batch_02,FOC006,revision_planner,false
+"Simple checklist for tracking daily learning goals",focus_support,synthetic,curated_batch_02,FOC007,learning_checklist,false
+"Dashboard showing study streaks and completed learning sessions",focus_support,synthetic,curated_batch_02,FOC008,study_streaks,false
+"App that tracks time spent on different study subjects",focus_support,synthetic,curated_batch_02,FOC009,subject_time_tracker,false
+"Digital flashcard organizer for managing revision sessions",focus_support,synthetic,curated_batch_02,FOC010,flashcard_organizer,false

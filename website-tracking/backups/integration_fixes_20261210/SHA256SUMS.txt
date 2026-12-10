@@ -1,0 +1,11 @@
+3a29c47f525c30e9b82f3abde3b61d947f020083493c14c98fc7460bd39eaef7 *./api/activity_store.py
+2d121321e0a39c8d8a5821947956834c6e94bbc99ee859a1c7e1611f4fa46484 *./api/server.py
+54e0b5874c008fa74ce23ab8aa234a211ed7de3c3a13dfbcdc4b5bead63f8e3e *./api/tests/test_api.py
+7699dd14f2a5746111cf5abc03816789fefe61301ca21fcfca756ad7a7b5a052 *./dashboard/analytics.py
+374e82d5c7ed55fa1afbe729a884f86d37b1c47fa8d83597a1cbb08b84f3ad30 *./dashboard/study_dashboard.py
+1c3a9042e6590bce4aa33726d7bd4076c5094ea061867e032121741d1e90ad51 *./dashboard/tests/test_dashboard.py
+2e78bee61e5747f99c7c38136a0ddec95c9101b91effa4d7eb74931ecd501b96 *./data/activity.db
+0c1e6539b83f688defdff16107ca460029c85aef44d5f028016bca647d8d7131 *./extension/background.js
+225c3b37f7a1ca3e01af7b559b7eaf0fe298af7a7c3cccd190b3e07df95643c9 *./extension/src/core.js
+1f361275fede1ae484f3c638e778ca25d3bbce27b4e0c9ec4e586b9c2730a8a2 *./extension/tests/background.test.js
+174b1e5830b495cbe9095e546115997906fe1a61d51196016bed08f598cc522f *./extension/tests/core.test.js

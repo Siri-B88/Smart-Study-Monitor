@@ -1,0 +1,121 @@
+{
+  "strategy": "StratifiedGroupKFold holdout (1/5 groups) + grouped 5-fold CV on train",
+  "random_seed": 42,
+  "test_folds": 5,
+  "cv_folds": 5,
+  "master_sha256": "f68980623b7b99a810377d32578862e2143bba57a8278643a273be3bba0d98cd",
+  "train": {
+    "examples": 185,
+    "groups": 127,
+    "examples_by_label": {
+      "educational": 44,
+      "entertainment": 49,
+      "focus_support": 48,
+      "uncertain": 44
+    },
+    "groups_by_label": {
+      "educational": 37,
+      "entertainment": 38,
+      "focus_support": 27,
+      "uncertain": 25
+    }
+  },
+  "test": {
+    "examples": 47,
+    "groups": 32,
+    "examples_by_label": {
+      "educational": 10,
+      "entertainment": 13,
+      "focus_support": 13,
+      "uncertain": 11
+    },
+    "groups_by_label": {
+      "educational": 9,
+      "entertainment": 10,
+      "focus_support": 7,
+      "uncertain": 6
+    }
+  },
+  "cv_folds_detail": {
+    "0": {
+      "examples": 37,
+      "groups": 25,
+      "examples_by_label": {
+        "educational": 8,
+        "entertainment": 10,
+        "focus_support": 10,
+        "uncertain": 9
+      },
+      "groups_by_label": {
+        "educational": 7,
+        "entertainment": 8,
+        "focus_support": 5,
+        "uncertain": 5
+      }
+    },
+    "1": {
+      "examples": 37,
+      "groups": 25,
+      "examples_by_label": {
+        "educational": 9,
+        "entertainment": 10,
+        "focus_support": 10,
+        "uncertain": 8
+      },
+      "groups_by_label": {
+        "educational": 7,
+        "entertainment": 7,
+        "focus_support": 6,
+        "uncertain": 5
+      }
+    },
+    "2": {
+      "examples": 37,
+      "groups": 26,
+      "examples_by_label": {
+        "educational": 9,
+        "entertainment": 10,
+        "focus_support": 9,
+        "uncertain": 9
+      },
+      "groups_by_label": {
+        "educational": 8,
+        "entertainment": 8,
+        "focus_support": 5,
+        "uncertain": 5
+      }
+    },
+    "3": {
+      "examples": 37,
+      "groups": 26,
+      "examples_by_label": {
+        "educational": 9,
+        "entertainment": 9,
+        "focus_support": 10,
+        "uncertain": 9
+      },
+      "groups_by_label": {
+        "educational": 8,
+        "entertainment": 7,
+        "focus_support": 6,
+        "uncertain": 5
+      }
+    },
+    "4": {
+      "examples": 37,
+      "groups": 25,
+      "examples_by_label": {
+        "educational": 9,
+        "entertainment": 10,
+        "focus_support": 9,
+        "uncertain": 9
+      },
+      "groups_by_label": {
+        "educational": 7,
+        "entertainment": 8,
+        "focus_support": 5,
+        "uncertain": 5
+      }
+    }
+  }
+}

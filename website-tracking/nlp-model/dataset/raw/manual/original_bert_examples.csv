@@ -1,0 +1,21 @@
+text,label,source_type,source_name,source_id,group_id,reviewed
+Python programming tutorial for beginners,educational,manual,original_bert_examples,ORIGINAL_001,python_basics,true
+Advanced Java programming course,educational,manual,original_bert_examples,ORIGINAL_002,original_group_002,true
+Machine learning fundamentals lecture,educational,manual,original_bert_examples,ORIGINAL_003,machine_learning,true
+Engineering mathematics lessons,educational,manual,original_bert_examples,ORIGINAL_004,original_group_004,true
+Data structures and algorithms explained,educational,manual,original_bert_examples,ORIGINAL_005,original_group_005,true
+Funny comedy video compilation,entertainment,manual,original_bert_examples,ORIGINAL_006,comedy_sketches,true
+Latest movie trailer and reviews,entertainment,manual,original_bert_examples,ORIGINAL_007,movie_gossip,true
+Funny gaming moments,entertainment,manual,original_bert_examples,ORIGINAL_008,gaming_comedy,true
+Celebrity entertainment news,entertainment,manual,original_bert_examples,ORIGINAL_009,original_group_009,true
+Music videos and dance performances,entertainment,manual,original_bert_examples,ORIGINAL_010,music_performance,true
+Pomodoro study timer,focus_support,manual,original_bert_examples,ORIGINAL_011,pomodoro_timer,true
+Student productivity planner,focus_support,manual,original_bert_examples,ORIGINAL_012,study_planner,true
+Daily study schedule organizer,focus_support,manual,original_bert_examples,ORIGINAL_013,study_timetable,true
+Task management for students,focus_support,manual,original_bert_examples,ORIGINAL_014,assignment_manager,true
+Focus music and study workspace,focus_support,manual,original_bert_examples,ORIGINAL_015,original_group_015,true
+Random video,uncertain,manual,original_bert_examples,ORIGINAL_016,original_group_016,true
+Interesting content,uncertain,manual,original_bert_examples,ORIGINAL_017,original_group_017,true
+Unknown webpage,uncertain,manual,original_bert_examples,ORIGINAL_018,original_group_018,true
+Untitled page,uncertain,manual,original_bert_examples,ORIGINAL_019,original_group_019,true
+Something happened today,uncertain,manual,original_bert_examples,ORIGINAL_020,original_group_020,true

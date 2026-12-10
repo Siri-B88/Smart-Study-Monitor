@@ -1,0 +1,211 @@
+{
+  "model_name": "google-bert/bert-base-uncased",
+  "labels": [
+    "educational",
+    "entertainment",
+    "focus_support",
+    "uncertain"
+  ],
+  "pooling": "attention_mask_mean",
+  "max_length": 128,
+  "embedding_dim": 768,
+  "bert_frozen": true,
+  "classifier": "LogisticRegression(class_weight=balanced)",
+  "selected_params": {
+    "C": 0.1,
+    "standard_scaler": false
+  },
+  "cv_results": [
+    {
+      "C": 0.1,
+      "scale": false,
+      "macro_f1_mean": 0.9273074843972676,
+      "macro_f1_std": 0.04345486437465174,
+      "fold_scores": [
+        0.95,
+        0.848,
+        0.9471,
+        0.9177,
+        0.9737
+      ]
+    },
+    {
+      "C": 0.01,
+      "scale": false,
+      "macro_f1_mean": 0.9166801585067837,
+      "macro_f1_std": 0.040063478731490576,
+      "fold_scores": [
+        0.9224,
+        0.848,
+        0.9216,
+        0.9177,
+        0.9737
+      ]
+    },
+    {
+      "C": 0.01,
+      "scale": true,
+      "macro_f1_mean": 0.9164251314560913,
+      "macro_f1_std": 0.0503712205342209,
+      "fold_scores": [
+        0.95,
+        0.8186,
+        0.9471,
+        0.9177,
+        0.9487
+      ]
+    },
+    {
+      "C": 0.1,
+      "scale": true,
+      "macro_f1_mean": 0.9164251314560913,
+      "macro_f1_std": 0.0503712205342209,
+      "fold_scores": [
+        0.95,
+        0.8186,
+        0.9471,
+        0.9177,
+        0.9487
+      ]
+    },
+    {
+      "C": 1.0,
+      "scale": false,
+      "macro_f1_mean": 0.9164251314560913,
+      "macro_f1_std": 0.0503712205342209,
+      "fold_scores": [
+        0.95,
+        0.8186,
+        0.9471,
+        0.9177,
+        0.9487
+      ]
+    },
+    {
+      "C": 10.0,
+      "scale": false,
+      "macro_f1_mean": 0.9108779301194161,
+      "macro_f1_std": 0.048374004256119374,
+      "fold_scores": [
+        0.9248,
+        0.8174,
+        0.9471,
+        0.9164,
+        0.9487
+      ]
+    },
+    {
+      "C": 1.0,
+      "scale": true,
+      "macro_f1_mean": 0.9107102928890853,
+      "macro_f1_std": 0.048145746082257156,
+      "fold_scores": [
+        0.95,
+        0.8186,
+        0.9199,
+        0.9164,
+        0.9487
+      ]
+    },
+    {
+      "C": 100.0,
+      "scale": false,
+      "macro_f1_mean": 0.9106231264435598,
+      "macro_f1_std": 0.05185325866051624,
+      "fold_scores": [
+        0.95,
+        0.8174,
+        0.9471,
+        0.8899,
+        0.9487
+      ]
+    },
+    {
+      "C": 10.0,
+      "scale": true,
+      "macro_f1_mean": 0.9001365099468815,
+      "macro_f1_std": 0.044329183395680864,
+      "fold_scores": [
+        0.95,
+        0.8186,
+        0.8955,
+        0.9164,
+        0.9202
+      ]
+    },
+    {
+      "C": 100.0,
+      "scale": true,
+      "macro_f1_mean": 0.8904864042905839,
+      "macro_f1_std": 0.03558645849116354,
+      "fold_scores": [
+        0.9004,
+        0.8221,
+        0.8934,
+        0.9164,
+        0.9202
+      ]
+    }
+  ],
+  "confidence_threshold": 0.55,
+  "confidence_threshold_table": [
+    {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accuracy_above": 0.9255
+    },
+    {
+      "threshold": 0.35,
+      "coverage": 0.9947,
+      "accuracy_above": 0.9305
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9734,
+      "accuracy_above": 0.9399
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.9255,
+      "accuracy_above": 0.9425
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9096,
+      "accuracy_above": 0.9415
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.8617,
+      "accuracy_above": 0.9691
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.8191,
+      "accuracy_above": 0.974
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.7447,
+      "accuracy_above": 0.9857
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.7074,
+      "accuracy_above": 0.9925
+    }
+  ],
+  "confidence_note": "max predicted probability; uncalibrated, flags low-confidence only",
+  "train_examples": 188,
+  "train_groups": 130,
+  "train_sha256": "d4934e377c665975fb3b213b389d98d899f377bb37948f222dbea79ca129eb09",
+  "master_sha256": "d16f8623efb4b4604da918c4a4b528c590ab80fb6353329f278299c2e15ea494",
+  "random_seed": 42,
+  "trained_at": "2026-12-10T09:52:46+00:00",
+  "versions": {
+    "python": "3.13.7",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.24.1",
+    "scikit-learn": "1.9.1"
+  }
+}

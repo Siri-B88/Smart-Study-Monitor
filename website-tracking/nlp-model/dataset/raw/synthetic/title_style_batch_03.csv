@@ -1,0 +1,69 @@
+text,label,source_type,source_name,source_id,group_id,reviewed,notes
+"Recursion in Python - Lecture 7 | Intro to Computer Science",educational,synthetic,curated_batch_03,B3_EDU_001,b3_python_recursion,false,title-style
+"Organic Chemistry: Nomenclature of Alkanes - Study Notes",educational,synthetic,curated_batch_03,B3_EDU_002,b3_alkane_nomenclature,false,title-style
+"Matrix multiplication explained with examples - Linear Algebra Basics",educational,synthetic,curated_batch_03,B3_EDU_003,b3_matrix_multiplication,false,title-style
+"Ohm's Law and Series Circuits | Physics Class 10",educational,synthetic,curated_batch_03,B3_EDU_004,b3_ohms_law,false,title-style
+"Cell Division: Mitosis vs Meiosis - Biology Lesson",educational,synthetic,curated_batch_03,B3_EDU_005,b3_cell_division,false,title-style
+"How to Write a Thesis Statement | University Writing Center",educational,synthetic,curated_batch_03,B3_EDU_006,b3_thesis_writing,false,title-style
+"Spanish for Beginners: Present Tense Verbs - Lesson 4",educational,synthetic,curated_batch_03,B3_EDU_007,b3_spanish_verbs,false,title-style
+"Understanding TCP/IP Networking - Computer Networks Course",educational,synthetic,curated_batch_03,B3_EDU_008,b3_tcp_ip,false,title-style
+"Sorting Algorithms: Merge Sort and Quick Sort Compared",educational,synthetic,curated_batch_03,B3_EDU_009,b3_sorting_algorithms,false,title-style
+"Introduction to Statistics: Mean, Median and Standard Deviation",educational,synthetic,curated_batch_03,B3_EDU_010,b3_descriptive_stats,false,title-style
+"The French Revolution: Causes and Consequences - World History",educational,synthetic,curated_batch_03,B3_EDU_011,b3_french_revolution,false,title-style
+"Thermodynamics Lecture 3: The Second Law and Entropy",educational,synthetic,curated_batch_03,B3_EDU_012,b3_thermodynamics,false,title-style
+"Git Branching Tutorial - Learn Version Control",educational,synthetic,curated_batch_03,B3_EDU_013,b3_git_branching,false,title-style
+"Integration by Parts - Practice Problems with Solutions",educational,synthetic,curated_batch_03,B3_EDU_014,b3_integration_by_parts,false,title-style
+"Neural Networks from Scratch: Backpropagation Explained",educational,synthetic,curated_batch_03,B3_EDU_015,b3_backpropagation,false,title-style
+"Accounting Basics: Debits and Credits for Beginners",educational,synthetic,curated_batch_03,B3_EDU_016,b3_accounting_basics,false,title-style
+"Plate Tectonics and Earthquakes - Geography Revision Notes",educational,synthetic,curated_batch_03,B3_EDU_017,b3_plate_tectonics,false,title-style
+"Top 10 Funniest Movie Bloopers of All Time",entertainment,synthetic,curated_batch_03,B3_ENT_001,b3_movie_bloopers,false,title-style
+"Season 3 Episode 5 Recap - Fantasy Drama Series | TV Fan Blog",entertainment,synthetic,curated_batch_03,B3_ENT_002,b3_episode_recap,false,title-style
+"Watch Live: Premier League Match Day Highlights",entertainment,synthetic,curated_batch_03,B3_ENT_003,b3_league_highlights,false,title-style
+"Trending Memes This Week - Laugh Out Loud Compilation",entertainment,synthetic,curated_batch_03,B3_ENT_004,b3_memes,false,title-style
+"Battle Royale Season Update: New Map and Skins Revealed",entertainment,synthetic,curated_batch_03,B3_ENT_005,b3_battle_royale_update,false,title-style
+"Official Music Video - Summer Hit Single 2026",entertainment,synthetic,curated_batch_03,B3_ENT_006,b3_music_video,false,title-style
+"Celebrity Couple Spotted on Vacation - Entertainment Tonight Gossip",entertainment,synthetic,curated_batch_03,B3_ENT_007,b3_celebrity_vacation,false,title-style
+"Reaction Video: Fans Watch the Movie Finale for the First Time",entertainment,synthetic,curated_batch_03,B3_ENT_008,b3_reaction_video,false,title-style
+"Play Free Puzzle Games Online - No Download Required",entertainment,synthetic,curated_batch_03,B3_ENT_009,b3_online_puzzle_games,false,title-style
+"Live Stream: Speedrunning a Classic Platformer Game",entertainment,synthetic,curated_batch_03,B3_ENT_010,b3_speedrun_stream,false,title-style
+"Box Office Weekend Results: Superhero Sequel Tops Charts",entertainment,synthetic,curated_batch_03,B3_ENT_011,b3_box_office,false,title-style
+"Prank Videos Gone Wrong - Hilarious Moments",entertainment,synthetic,curated_batch_03,B3_ENT_012,b3_prank_videos,false,title-style
+"K-pop Dance Practice Video - Full Choreography",entertainment,synthetic,curated_batch_03,B3_ENT_013,b3_dance_practice,false,title-style
+"Reality Show Elimination Night: Who Went Home?",entertainment,synthetic,curated_batch_03,B3_ENT_014,b3_reality_show,false,title-style
+"Unboxing the Newest Gaming Console - First Impressions",entertainment,synthetic,curated_batch_03,B3_ENT_015,b3_console_unboxing,false,title-style
+"Late Night Talk Show Monologue - Best Jokes",entertainment,synthetic,curated_batch_03,B3_ENT_016,b3_talk_show,false,title-style
+"Focus Timer - 25 Minute Work Session | Online Timer",focus_support,synthetic,curated_batch_03,B3_FOC_001,b3_focus_timer,false,title-style
+"My Tasks - To-Do List | Organize Your Day",focus_support,synthetic,curated_batch_03,B3_FOC_002,b3_todo_list,false,title-style
+"Weekly Study Planner Template - Printable Schedule",focus_support,synthetic,curated_batch_03,B3_FOC_003,b3_weekly_planner_template,false,title-style
+"Habit Tracker: Build a Daily Reading Habit",focus_support,synthetic,curated_batch_03,B3_FOC_004,b3_reading_habit_tracker,false,title-style
+"Exam Countdown - Days Remaining Until Finals",focus_support,synthetic,curated_batch_03,B3_FOC_005,b3_exam_countdown,false,title-style
+"Notes - Personal Knowledge Base for Class Notes",focus_support,synthetic,curated_batch_03,B3_FOC_006,b3_knowledge_base,false,title-style
+"Ambient Rain Sounds for Concentration - Study With Me 2 Hours",focus_support,synthetic,curated_batch_03,B3_FOC_007,b3_ambient_study_sounds,false,title-style
+"Group Project Board - Team Tasks and Deadlines",focus_support,synthetic,curated_batch_03,B3_FOC_008,b3_group_project_board,false,title-style
+"Spaced Repetition Review Queue - 42 Cards Due Today",focus_support,synthetic,curated_batch_03,B3_FOC_009,b3_spaced_repetition_queue,false,title-style
+"Time Blocking Calendar - Plan Your Study Hours",focus_support,synthetic,curated_batch_03,B3_FOC_010,b3_time_blocking,false,title-style
+"Assignment Tracker | Due This Week: 3 Items",focus_support,synthetic,curated_batch_03,B3_FOC_011,b3_assignment_due_list,false,title-style
+"Distraction Blocker Settings - Blocked Sites List",focus_support,synthetic,curated_batch_03,B3_FOC_012,b3_blocker_settings,false,title-style
+"Goal Setting Worksheet for the Semester",focus_support,synthetic,curated_batch_03,B3_FOC_013,b3_semester_goals,false,title-style
+"Focus Mode Enabled - Notifications Paused for 50 Minutes",focus_support,synthetic,curated_batch_03,B3_FOC_014,b3_focus_mode_notice,false,title-style
+"Daily Journal - What Did I Accomplish Today?",focus_support,synthetic,curated_batch_03,B3_FOC_015,b3_daily_journal,false,title-style
+"Study Group Scheduler - Find a Time That Works",focus_support,synthetic,curated_batch_03,B3_FOC_016,b3_study_group_scheduler,false,title-style
+"Screen Time Report: 4h 12m Productive This Week",focus_support,synthetic,curated_batch_03,B3_FOC_017,b3_screen_time_report,false,title-style
+"Mind Map Editor - Brainstorm Essay Outline",focus_support,synthetic,curated_batch_03,B3_FOC_018,b3_mind_map,false,title-style
+"Reading List Tracker - Books for This Course",focus_support,synthetic,curated_batch_03,B3_FOC_019,b3_reading_list,false,title-style
+"Lo-fi Beats to Study and Relax - Focus Playlist",focus_support,synthetic,curated_batch_03,B3_FOC_020,b3_lofi_playlist,false,title-style
+"Exam Revision Timetable Generator - Enter Your Subjects",focus_support,synthetic,curated_batch_03,B3_FOC_021,b3_revision_timetable,false,title-style
+"Pomodoro Statistics - Sessions Completed This Month",focus_support,synthetic,curated_batch_03,B3_FOC_022,b3_pomodoro_stats,false,title-style
+"Note-Taking App - Cornell Notes Template",focus_support,synthetic,curated_batch_03,B3_FOC_023,b3_cornell_notes,false,title-style
+"Online Whiteboard for Study Sessions - Untitled Board",focus_support,synthetic,curated_batch_03,B3_FOC_024,b3_study_whiteboard,false,title-style
+"Motivation Quote of the Day - Keep Going",focus_support,synthetic,curated_batch_03,B3_FOC_025,b3_motivation_quote,false,title-style
+"Website Time Limits - Daily Allowance Remaining",focus_support,synthetic,curated_batch_03,B3_FOC_026,b3_site_time_limits,false,title-style
+"Priority Matrix - Urgent vs Important Tasks",focus_support,synthetic,curated_batch_03,B3_FOC_027,b3_priority_matrix,false,title-style
+"Study Break Stretch Reminder - 5 Minute Break",focus_support,synthetic,curated_batch_03,B3_FOC_028,b3_stretch_break,false,title-style
+"New Tab",uncertain,synthetic,curated_batch_03,B3_UNC_001,b3_new_tab,false,title-style
+"Sign in to continue",uncertain,synthetic,curated_batch_03,B3_UNC_002,b3_sign_in,false,title-style
+"Document1",uncertain,synthetic,curated_batch_03,B3_UNC_003,b3_untitled_document,false,title-style
+"Page 2 of 14",uncertain,synthetic,curated_batch_03,B3_UNC_004,b3_page_number,false,title-style
+"Loading, please wait",uncertain,synthetic,curated_batch_03,B3_UNC_005,b3_loading,false,title-style
+"Search results",uncertain,synthetic,curated_batch_03,B3_UNC_006,b3_search_results,false,title-style
+"Inbox (3)",uncertain,synthetic,curated_batch_03,B3_UNC_007,b3_inbox,false,title-style

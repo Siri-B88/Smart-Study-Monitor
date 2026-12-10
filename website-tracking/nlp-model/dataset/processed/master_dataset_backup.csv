@@ -1,0 +1,45 @@
+text,label,source_type,source_name,source_id,group_id,reviewed
+Python programming tutorial explaining variables and loops,educational,manual,project_examples,manual_001,python_basics,True
+Mathematics lesson explaining quadratic equations,educational,manual,project_examples,manual_002,quadratic_equations,True
+Lecture explaining machine learning concepts,educational,manual,project_examples,manual_003,machine_learning,True
+Funny gaming moments and comedy videos,entertainment,manual,project_examples,manual_004,gaming_comedy,True
+Movie trailers and celebrity gossip,entertainment,manual,project_examples,manual_005,movie_gossip,True
+Music performances and entertainment clips,entertainment,manual,project_examples,manual_006,music_performance,True
+Online Pomodoro timer for focused study sessions,focus_support,manual,project_examples,manual_007,pomodoro_timer,True
+Student task planner with daily study goals,focus_support,manual,project_examples,manual_008,study_planner,True
+Productivity dashboard for tracking daily tasks,focus_support,manual,project_examples,manual_009,productivity_dashboard,True
+Webpage with no title or meaningful description,uncertain,manual,project_examples,manual_010,missing_information,True
+Random webpage with unclear content and purpose,uncertain,manual,project_examples,manual_011,unclear_content,True
+Page containing unrelated words without context,uncertain,manual,project_examples,manual_012,ambiguous_text,True
+Step by step guide to learning Java programming,educational,synthetic,reviewed_synthetic,SYN001,java_learning,True
+Video explaining calculus with worked examples,educational,synthetic,reviewed_synthetic,SYN002,calculus_video,True
+Beginner tutorial about database management systems,educational,synthetic,reviewed_synthetic,SYN003,database_tutorial,True
+Online multiplayer game highlights and funny reactions,entertainment,synthetic,reviewed_synthetic,SYN004,game_highlights,True
+Comedy sketches and funny short videos,entertainment,synthetic,reviewed_synthetic,SYN005,comedy_sketches,True
+Celebrity interviews and movie reviews,entertainment,synthetic,reviewed_synthetic,SYN006,celebrity_interviews,True
+Website providing a study timetable generator,focus_support,synthetic,reviewed_synthetic,SYN007,study_timetable,True
+Application for managing assignments and deadlines,focus_support,synthetic,reviewed_synthetic,SYN008,assignment_manager,True
+Dashboard showing daily productivity and focus time,focus_support,synthetic,reviewed_synthetic,SYN009,focus_dashboard,True
+Website displays an empty page without readable content,uncertain,synthetic,reviewed_synthetic,SYN010,empty_page,True
+Page title contains unrelated words without context,uncertain,synthetic,reviewed_synthetic,SYN011,unrelated_words,True
+Webpage description is missing and purpose is unknown,uncertain,synthetic,reviewed_synthetic,SYN012,missing_description,True
+Python programming tutorial for beginners,educational,manual,original_bert_examples,ORIGINAL_001,original_group_001,False
+Advanced Java programming course,educational,manual,original_bert_examples,ORIGINAL_002,original_group_002,False
+Machine learning fundamentals lecture,educational,manual,original_bert_examples,ORIGINAL_003,original_group_003,False
+Engineering mathematics lessons,educational,manual,original_bert_examples,ORIGINAL_004,original_group_004,False
+Data structures and algorithms explained,educational,manual,original_bert_examples,ORIGINAL_005,original_group_005,False
+Funny comedy video compilation,entertainment,manual,original_bert_examples,ORIGINAL_006,original_group_006,False
+Latest movie trailer and reviews,entertainment,manual,original_bert_examples,ORIGINAL_007,original_group_007,False
+Funny gaming moments,entertainment,manual,original_bert_examples,ORIGINAL_008,original_group_008,False
+Celebrity entertainment news,entertainment,manual,original_bert_examples,ORIGINAL_009,original_group_009,False
+Music videos and dance performances,entertainment,manual,original_bert_examples,ORIGINAL_010,original_group_010,False
+Pomodoro study timer,focus_support,manual,original_bert_examples,ORIGINAL_011,original_group_011,False
+Student productivity planner,focus_support,manual,original_bert_examples,ORIGINAL_012,original_group_012,False
+Daily study schedule organizer,focus_support,manual,original_bert_examples,ORIGINAL_013,original_group_013,False
+Task management for students,focus_support,manual,original_bert_examples,ORIGINAL_014,original_group_014,False
+Focus music and study workspace,focus_support,manual,original_bert_examples,ORIGINAL_015,original_group_015,False
+Random video,uncertain,manual,original_bert_examples,ORIGINAL_016,original_group_016,False
+Interesting content,uncertain,manual,original_bert_examples,ORIGINAL_017,original_group_017,False
+Unknown webpage,uncertain,manual,original_bert_examples,ORIGINAL_018,original_group_018,False
+Untitled page,uncertain,manual,original_bert_examples,ORIGINAL_019,original_group_019,False
+Something happened today,uncertain,manual,original_bert_examples,ORIGINAL_020,original_group_020,False

@@ -1,0 +1,9 @@
+source_name,source_type,description,license,url,revision,attribution
+project_examples,manual,Hand-written project examples (manual_samples.csv),project-internal,,,Smart Study Monitor team
+original_bert_examples,manual,The original 20 BERT experiment examples (website_samples.csv) with reviewed groupings,project-internal,,,Smart Study Monitor team
+reviewed_synthetic,synthetic,First synthetic batch (synthetic_samples.csv),project-internal,,,Smart Study Monitor team (AI-assisted generation)
+curated_batch_02,synthetic,Synthetic batch 02 (descriptive sentences; one file per label),project-internal,,,Smart Study Monitor team (AI-assisted generation)
+curated_batch_03,synthetic,Synthetic batch 03 written in browser page-title style,project-internal,,,Smart Study Monitor team (AI-generated; AI-reviewed)
+hf_multilabel_web_categorization,public,"Hand-selected English page titles from the Multi-Label Web Page Classification Dataset (Common Crawl derived). Original labels were LLM-generated and are kept only in original_label; project labels were assigned during manual review.",CC-BY-4.0,https://huggingface.co/datasets/tshasan/multi-label-web-categorization,64750e46aa6fbfc449f178818344d0353841f079,"tshasan, Multi-Label Web Page Classification Dataset, Hugging Face (CC BY 4.0); underlying pages from Common Crawl"
+ai_assistant_examples,manual,Reviewed AI assistant classification examples (16 records),project-internal,,,Smart Study Monitor team
+classification_boundary_examples,manual,"AI-assisted examples curated for testing classification boundaries between focus_support and entertainment",project-internal,,,"Smart Study Monitor team (AI-assisted generation; pending review)"

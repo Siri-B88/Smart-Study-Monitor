@@ -1,0 +1,11 @@
+text,label,source_type,source_name,source_id,group_id,reviewed
+"Lecture notes explaining Newton's laws of motion with solved problems",educational,synthetic,curated_batch_02,EDU001,newton_laws_notes,false
+"Video lesson on balancing chemical equations for high school students",educational,synthetic,curated_batch_02,EDU002,chemical_equations,false
+"Interactive guide to binary search trees with code examples",educational,synthetic,curated_batch_02,EDU003,binary_search_trees,false
+"Online course module introducing microeconomics supply and demand",educational,synthetic,curated_batch_02,EDU004,microeconomics_intro,false
+"Article explaining how photosynthesis converts light into chemical energy",educational,synthetic,curated_batch_02,EDU005,photosynthesis_article,false
+"English grammar lesson covering active and passive voice",educational,synthetic,curated_batch_02,EDU006,grammar_voice,false
+"Worked examples of probability problems using Bayes theorem",educational,synthetic,curated_batch_02,EDU007,bayes_probability,false
+"Documentation page describing SQL joins with sample queries",educational,synthetic,curated_batch_02,EDU008,sql_joins_docs,false
+"History lecture about the causes of the First World War",educational,synthetic,curated_batch_02,EDU009,ww1_history_lecture,false
+"Tutorial on solving linear differential equations step by step",educational,synthetic,curated_batch_02,EDU010,linear_ode_tutorial,false

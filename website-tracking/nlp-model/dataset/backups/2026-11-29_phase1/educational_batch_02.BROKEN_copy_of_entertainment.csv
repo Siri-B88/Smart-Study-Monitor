@@ -1,0 +1,12 @@
+
+text,label,source_type,source_name,source_id,group_id,reviewed
+"Review of the latest action movie with cast and storyline details",entertainment,synthetic,curated_batch_02,ENT001,action_movie_review,false
+"Live cricket match highlights and best moments",entertainment,synthetic,curated_batch_02,ENT002,cricket_highlights,false
+"Stand-up comedy performance featuring jokes and audience reactions",entertainment,synthetic,curated_batch_02,ENT003,standup_comedy,false
+"Popular video game walkthrough showing boss battles",entertainment,synthetic,curated_batch_02,ENT004,game_walkthrough,false
+"Music album review discussing songs and artist performances",entertainment,synthetic,curated_batch_02,ENT005,music_album_review,false
+"Behind-the-scenes footage from a television series",entertainment,synthetic,curated_batch_02,ENT006,tv_series_bts,false
+"Funny animal videos collected for casual viewing",entertainment,synthetic,curated_batch_02,ENT007,funny_animals,false
+"Celebrity award ceremony performances and interviews",entertainment,synthetic,curated_batch_02,ENT008,award_show,false
+"Documentary about famous actors and their film careers",entertainment,synthetic,curated_batch_02,ENT009,actor_documentary,false
+"Animated short film created for entertainment",entertainment,synthetic,curated_batch_02,ENT010,animated_short_film,false

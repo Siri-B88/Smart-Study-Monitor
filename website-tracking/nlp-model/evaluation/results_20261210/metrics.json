@@ -1,0 +1,3303 @@
+{
+  "eval_file": "realistic_titles_eval_20261210.csv",
+  "n_examples": 64,
+  "label_counts": {
+    "educational": 16,
+    "entertainment": 16,
+    "focus_support": 16,
+    "uncertain": 16
+  },
+  "boundary_examples": 10,
+  "exact_in_master": [
+    "Pomodoro study timer",
+    "New Tab",
+    "Untitled",
+    "404 Not Found",
+    "Access denied"
+  ],
+  "near_dup_ge_0.85": [
+    [
+      "Pomodoro study timer",
+      "Pomodoro study timer",
+      1.0
+    ],
+    [
+      "New Tab",
+      "New Tab",
+      1.0
+    ],
+    [
+      "Untitled",
+      "Untitled",
+      1.0
+    ],
+    [
+      "404 Not Found",
+      "404 Not Found",
+      1.0
+    ],
+    [
+      "Access denied",
+      "Access denied",
+      1.0
+    ]
+  ],
+  "models": {
+    "old": {
+      "dir": "saved_models\\archive\\20261210_152246",
+      "pipeline_steps": [
+        "standardscaler",
+        "logisticregression"
+      ],
+      "C": 0.01,
+      "class_weight": "balanced",
+      "labels": [
+        "educational",
+        "entertainment",
+        "focus_support",
+        "uncertain"
+      ],
+      "threshold": 0.3,
+      "model_name": "google-bert/bert-base-uncased",
+      "pooling": "attention_mask_mean",
+      "max_length": 128,
+      "train_examples": 185,
+      "train_groups": 127,
+      "master_sha256": "f68980623b7b99a810377d32578862e2143bba57a8278643a273be3bba0d98cd",
+      "train_sha256": "5cdfe31c9d9300f71fb5b9667e09984359381fe36567e0aa40d7768dd1912b14",
+      "trained_at": "2026-12-08T16:16:39+00:00",
+      "selected_params": {
+        "C": 0.01,
+        "standard_scaler": true
+      },
+      "best_cv_macro_f1": 0.958,
+      "versions": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "transformers": "5.24.1",
+        "scikit-learn": "1.9.1"
+      }
+    },
+    "new": {
+      "dir": "saved_models",
+      "pipeline_steps": [
+        "logisticregression"
+      ],
+      "C": 0.1,
+      "class_weight": "balanced",
+      "labels": [
+        "educational",
+        "entertainment",
+        "focus_support",
+        "uncertain"
+      ],
+      "threshold": 0.55,
+      "model_name": "google-bert/bert-base-uncased",
+      "pooling": "attention_mask_mean",
+      "max_length": 128,
+      "train_examples": 188,
+      "train_groups": 130,
+      "master_sha256": "d16f8623efb4b4604da918c4a4b528c590ab80fb6353329f278299c2e15ea494",
+      "train_sha256": "d4934e377c665975fb3b213b389d98d899f377bb37948f222dbea79ca129eb09",
+      "trained_at": "2026-12-10T09:52:46+00:00",
+      "selected_params": {
+        "C": 0.1,
+        "standard_scaler": false
+      },
+      "best_cv_macro_f1": 0.927,
+      "versions": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "transformers": "5.24.1",
+        "scikit-learn": "1.9.1"
+      }
+    }
+  },
+  "native": {
+    "old": {
+      "all": {
+        "n": 64,
+        "accuracy": 0.844,
+        "macro_f1": 0.845,
+        "per_class": {
+          "educational": {
+            "precision": 0.938,
+            "recall": 0.938,
+            "f1": 0.938,
+            "support": 16
+          },
+          "entertainment": {
+            "precision": 0.652,
+            "recall": 0.938,
+            "f1": 0.769,
+            "support": 16
+          },
+          "focus_support": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.933,
+            "support": 16
+          },
+          "uncertain": {
+            "precision": 0.909,
+            "recall": 0.625,
+            "f1": 0.741,
+            "support": 16
+          }
+        },
+        "confusion": [
+          [
+            15,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            14,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            10
+          ]
+        ],
+        "uncertain_predictions": 11
+      },
+      "clear_only": {
+        "n": 54,
+        "accuracy": 0.944,
+        "macro_f1": 0.943,
+        "per_class": {
+          "educational": {
+            "precision": 0.938,
+            "recall": 0.938,
+            "f1": 0.938,
+            "support": 16
+          },
+          "entertainment": {
+            "precision": 0.938,
+            "recall": 0.938,
+            "f1": 0.938,
+            "support": 16
+          },
+          "focus_support": {
+            "precision": 1.0,
+            "recall": 0.933,
+            "f1": 0.966,
+            "support": 15
+          },
+          "uncertain": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1": 0.933,
+            "support": 7
+          }
+        },
+        "confusion": [
+          [
+            15,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            7
+          ]
+        ],
+        "uncertain_predictions": 8
+      },
+      "no_training_overlap": {
+        "n": 59,
+        "accuracy": 0.831,
+        "macro_f1": 0.817,
+        "per_class": {
+          "educational": {
+            "precision": 0.938,
+            "recall": 0.938,
+            "f1": 0.938,
+            "support": 16
+          },
+          "entertainment": {
+            "precision": 0.652,
+            "recall": 0.938,
+            "f1": 0.769,
+            "support": 16
+          },
+          "focus_support": {
+            "precision": 1.0,
+            "recall": 0.867,
+            "f1": 0.929,
+            "support": 15
+          },
+          "uncertain": {
+            "precision": 0.857,
+            "recall": 0.5,
+            "f1": 0.632,
+            "support": 12
+          }
+        },
+        "confusion": [
+          [
+            15,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            13,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            6
+          ]
+        ],
+        "uncertain_predictions": 7
+      }
+    },
+    "new": {
+      "all": {
+        "n": 64,
+        "accuracy": 0.734,
+        "macro_f1": 0.74,
+        "per_class": {
+          "educational": {
+            "precision": 1.0,
+            "recall": 0.688,
+            "f1": 0.815,
+            "support": 16
+          },
+          "entertainment": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 16
+          },
+          "focus_support": {
+            "precision": 1.0,
+            "recall": 0.688,
+            "f1": 0.815,
+            "support": 16
+          },
+          "uncertain": {
+            "precision": 0.5,
+            "recall": 0.562,
+            "f1": 0.529,
+            "support": 16
+          }
+        },
+        "confusion": [
+          [
+            11,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            11,
+            4
+          ],
+          [
+            0,
+            7,
+            0,
+            9
+          ]
+        ],
+        "uncertain_predictions": 18
+      },
+      "clear_only": {
+        "n": 54,
+        "accuracy": 0.833,
+        "macro_f1": 0.817,
+        "per_class": {
+          "educational": {
+            "precision": 1.0,
+            "recall": 0.688,
+            "f1": 0.815,
+            "support": 16
+          },
+          "entertainment": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 16
+          },
+          "focus_support": {
+            "precision": 1.0,
+            "recall": 0.733,
+            "f1": 0.846,
+            "support": 15
+          },
+          "uncertain": {
+            "precision": 0.438,
+            "recall": 1.0,
+            "f1": 0.609,
+            "support": 7
+          }
+        },
+        "confusion": [
+          [
+            11,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            7
+          ]
+        ],
+        "uncertain_predictions": 16
+      },
+      "no_training_overlap": {
+        "n": 59,
+        "accuracy": 0.729,
+        "macro_f1": 0.715,
+        "per_class": {
+          "educational": {
+            "precision": 1.0,
+            "recall": 0.688,
+            "f1": 0.815,
+            "support": 16
+          },
+          "entertainment": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 16
+          },
+          "focus_support": {
+            "precision": 1.0,
+            "recall": 0.733,
+            "f1": 0.846,
+            "support": 15
+          },
+          "uncertain": {
+            "precision": 0.385,
+            "recall": 0.417,
+            "f1": 0.4,
+            "support": 12
+          }
+        },
+        "confusion": [
+          [
+            11,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            11,
+            3
+          ],
+          [
+            0,
+            7,
+            0,
+            5
+          ]
+        ],
+        "uncertain_predictions": 13
+      }
+    }
+  },
+  "sweep": {
+    "old": {
+      "0.0": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.844,
+          "macro_f1": 0.845,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.652,
+              "recall": 0.938,
+              "f1": 0.769,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.909,
+              "recall": 0.625,
+              "f1": 0.741,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              15,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              14,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              10
+            ]
+          ],
+          "uncertain_predictions": 11
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.944,
+          "macro_f1": 0.943,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.933,
+              "f1": 0.966,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.875,
+              "recall": 1.0,
+              "f1": 0.933,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              15,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              14,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 8
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.831,
+          "macro_f1": 0.817,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.652,
+              "recall": 0.938,
+              "f1": 0.769,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.867,
+              "f1": 0.929,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.857,
+              "recall": 0.5,
+              "f1": 0.632,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              15,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              13,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              6
+            ]
+          ],
+          "uncertain_predictions": 7
+        }
+      },
+      "0.3": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.844,
+          "macro_f1": 0.845,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.652,
+              "recall": 0.938,
+              "f1": 0.769,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.909,
+              "recall": 0.625,
+              "f1": 0.741,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              15,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              14,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              10
+            ]
+          ],
+          "uncertain_predictions": 11
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.944,
+          "macro_f1": 0.943,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.933,
+              "f1": 0.966,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.875,
+              "recall": 1.0,
+              "f1": 0.933,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              15,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              14,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 8
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.831,
+          "macro_f1": 0.817,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.652,
+              "recall": 0.938,
+              "f1": 0.769,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.867,
+              "f1": 0.929,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.857,
+              "recall": 0.5,
+              "f1": 0.632,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              15,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              13,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              6
+            ]
+          ],
+          "uncertain_predictions": 7
+        }
+      },
+      "0.35": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.844,
+          "macro_f1": 0.844,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.682,
+              "recall": 0.938,
+              "f1": 0.789,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.833,
+              "recall": 0.625,
+              "f1": 0.714,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              15,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              14,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              10
+            ]
+          ],
+          "uncertain_predictions": 12
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.944,
+          "macro_f1": 0.936,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 0.938,
+              "f1": 0.968,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.933,
+              "f1": 0.966,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.778,
+              "recall": 1.0,
+              "f1": 0.875,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              15,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              14,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 9
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.831,
+          "macro_f1": 0.814,
+          "per_class": {
+            "educational": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.682,
+              "recall": 0.938,
+              "f1": 0.789,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.867,
+              "f1": 0.929,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.75,
+              "recall": 0.5,
+              "f1": 0.6,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              15,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              13,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              6
+            ]
+          ],
+          "uncertain_predictions": 8
+        }
+      },
+      "0.4": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.812,
+          "macro_f1": 0.814,
+          "per_class": {
+            "educational": {
+              "precision": 0.933,
+              "recall": 0.875,
+              "f1": 0.903,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.682,
+              "recall": 0.938,
+              "f1": 0.789,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.714,
+              "recall": 0.625,
+              "f1": 0.667,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              13,
+              1
+            ],
+            [
+              0,
+              6,
+              0,
+              10
+            ]
+          ],
+          "uncertain_predictions": 14
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.907,
+          "macro_f1": 0.894,
+          "per_class": {
+            "educational": {
+              "precision": 0.933,
+              "recall": 0.875,
+              "f1": 0.903,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 0.938,
+              "f1": 0.968,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.867,
+              "f1": 0.929,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.636,
+              "recall": 1.0,
+              "f1": 0.778,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              13,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 11
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.797,
+          "macro_f1": 0.782,
+          "per_class": {
+            "educational": {
+              "precision": 0.933,
+              "recall": 0.875,
+              "f1": 0.903,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.682,
+              "recall": 0.938,
+              "f1": 0.789,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.889,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.6,
+              "recall": 0.5,
+              "f1": 0.545,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              12,
+              1
+            ],
+            [
+              0,
+              6,
+              0,
+              6
+            ]
+          ],
+          "uncertain_predictions": 10
+        }
+      },
+      "0.45": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.828,
+          "macro_f1": 0.832,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.714,
+              "recall": 0.938,
+              "f1": 0.811,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.688,
+              "recall": 0.688,
+              "f1": 0.688,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              13,
+              2
+            ],
+            [
+              0,
+              5,
+              0,
+              11
+            ]
+          ],
+          "uncertain_predictions": 16
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.907,
+          "macro_f1": 0.892,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 0.938,
+              "f1": 0.968,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.867,
+              "f1": 0.929,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.583,
+              "recall": 1.0,
+              "f1": 0.737,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              13,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 12
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.814,
+          "macro_f1": 0.804,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.714,
+              "recall": 0.938,
+              "f1": 0.811,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.889,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.583,
+              "recall": 0.583,
+              "f1": 0.583,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              12,
+              2
+            ],
+            [
+              0,
+              5,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 12
+        }
+      },
+      "0.5": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.828,
+          "macro_f1": 0.832,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.75,
+              "recall": 0.938,
+              "f1": 0.833,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.647,
+              "recall": 0.688,
+              "f1": 0.667,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              13,
+              3
+            ],
+            [
+              0,
+              5,
+              0,
+              11
+            ]
+          ],
+          "uncertain_predictions": 17
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.907,
+          "macro_f1": 0.892,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 0.938,
+              "f1": 0.968,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.867,
+              "f1": 0.929,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.583,
+              "recall": 1.0,
+              "f1": 0.737,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              13,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 12
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.814,
+          "macro_f1": 0.804,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.75,
+              "recall": 0.938,
+              "f1": 0.833,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.889,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.538,
+              "recall": 0.583,
+              "f1": 0.56,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              12,
+              3
+            ],
+            [
+              0,
+              5,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 13
+        }
+      },
+      "0.55": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.797,
+          "macro_f1": 0.805,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.737,
+              "recall": 0.875,
+              "f1": 0.8,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.857,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.579,
+              "recall": 0.688,
+              "f1": 0.629,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              14,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              12,
+              4
+            ],
+            [
+              0,
+              5,
+              0,
+              11
+            ]
+          ],
+          "uncertain_predictions": 19
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.87,
+          "macro_f1": 0.856,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.889,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.667,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              14,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              12,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 14
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.78,
+          "macro_f1": 0.775,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.737,
+              "recall": 0.875,
+              "f1": 0.8,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.733,
+              "f1": 0.846,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.467,
+              "recall": 0.583,
+              "f1": 0.519,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              14,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              14,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              11,
+              4
+            ],
+            [
+              0,
+              5,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 15
+        }
+      },
+      "0.6": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.766,
+          "macro_f1": 0.777,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.857,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.737,
+              "recall": 0.875,
+              "f1": 0.8,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.857,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.524,
+              "recall": 0.688,
+              "f1": 0.595,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              12,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              14,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              12,
+              4
+            ],
+            [
+              0,
+              5,
+              0,
+              11
+            ]
+          ],
+          "uncertain_predictions": 21
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.833,
+          "macro_f1": 0.822,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.857,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.933,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.889,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.438,
+              "recall": 1.0,
+              "f1": 0.609,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              12,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              14,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              12,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 16
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.746,
+          "macro_f1": 0.747,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.857,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.737,
+              "recall": 0.875,
+              "f1": 0.8,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.733,
+              "f1": 0.846,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.412,
+              "recall": 0.583,
+              "f1": 0.483,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              12,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              14,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              11,
+              4
+            ],
+            [
+              0,
+              5,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 17
+        }
+      }
+    },
+    "new": {
+      "0.0": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.797,
+          "macro_f1": 0.789,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.615,
+              "recall": 1.0,
+              "f1": 0.762,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.778,
+              "recall": 0.438,
+              "f1": 0.56,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              15,
+              0
+            ],
+            [
+              0,
+              8,
+              1,
+              7
+            ]
+          ],
+          "uncertain_predictions": 9
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.926,
+          "macro_f1": 0.908,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.941,
+              "recall": 1.0,
+              "f1": 0.97,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.938,
+              "recall": 1.0,
+              "f1": 0.968,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.75,
+              "recall": 0.857,
+              "f1": 0.8,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              6
+            ]
+          ],
+          "uncertain_predictions": 8
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.78,
+          "macro_f1": 0.736,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.615,
+              "recall": 1.0,
+              "f1": 0.762,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.933,
+              "recall": 0.933,
+              "f1": 0.933,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.6,
+              "recall": 0.25,
+              "f1": 0.353,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              14,
+              0
+            ],
+            [
+              0,
+              8,
+              1,
+              3
+            ]
+          ],
+          "uncertain_predictions": 5
+        }
+      },
+      "0.3": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.797,
+          "macro_f1": 0.789,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.615,
+              "recall": 1.0,
+              "f1": 0.762,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.938,
+              "recall": 0.938,
+              "f1": 0.938,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.778,
+              "recall": 0.438,
+              "f1": 0.56,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              15,
+              0
+            ],
+            [
+              0,
+              8,
+              1,
+              7
+            ]
+          ],
+          "uncertain_predictions": 9
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.926,
+          "macro_f1": 0.908,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.941,
+              "recall": 1.0,
+              "f1": 0.97,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.938,
+              "recall": 1.0,
+              "f1": 0.968,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.75,
+              "recall": 0.857,
+              "f1": 0.8,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              6
+            ]
+          ],
+          "uncertain_predictions": 8
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.78,
+          "macro_f1": 0.736,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.615,
+              "recall": 1.0,
+              "f1": 0.762,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.933,
+              "recall": 0.933,
+              "f1": 0.933,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.6,
+              "recall": 0.25,
+              "f1": 0.353,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              14,
+              0
+            ],
+            [
+              0,
+              8,
+              1,
+              3
+            ]
+          ],
+          "uncertain_predictions": 5
+        }
+      },
+      "0.35": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.766,
+          "macro_f1": 0.761,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.615,
+              "recall": 1.0,
+              "f1": 0.762,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.929,
+              "recall": 0.812,
+              "f1": 0.867,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.636,
+              "recall": 0.438,
+              "f1": 0.519,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              13,
+              2
+            ],
+            [
+              0,
+              8,
+              1,
+              7
+            ]
+          ],
+          "uncertain_predictions": 11
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.889,
+          "macro_f1": 0.867,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.941,
+              "recall": 1.0,
+              "f1": 0.97,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.929,
+              "recall": 0.867,
+              "f1": 0.897,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.6,
+              "recall": 0.857,
+              "f1": 0.706,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              13,
+              2
+            ],
+            [
+              0,
+              0,
+              1,
+              6
+            ]
+          ],
+          "uncertain_predictions": 10
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.746,
+          "macro_f1": 0.708,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.615,
+              "recall": 1.0,
+              "f1": 0.762,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.923,
+              "recall": 0.8,
+              "f1": 0.857,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.429,
+              "recall": 0.25,
+              "f1": 0.316,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              12,
+              2
+            ],
+            [
+              0,
+              8,
+              1,
+              3
+            ]
+          ],
+          "uncertain_predictions": 7
+        }
+      },
+      "0.4": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.766,
+          "macro_f1": 0.761,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.615,
+              "recall": 1.0,
+              "f1": 0.762,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.929,
+              "recall": 0.812,
+              "f1": 0.867,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.636,
+              "recall": 0.438,
+              "f1": 0.519,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              13,
+              2
+            ],
+            [
+              0,
+              8,
+              1,
+              7
+            ]
+          ],
+          "uncertain_predictions": 11
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.889,
+          "macro_f1": 0.867,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.941,
+              "recall": 1.0,
+              "f1": 0.97,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.929,
+              "recall": 0.867,
+              "f1": 0.897,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.6,
+              "recall": 0.857,
+              "f1": 0.706,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              13,
+              2
+            ],
+            [
+              0,
+              0,
+              1,
+              6
+            ]
+          ],
+          "uncertain_predictions": 10
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.746,
+          "macro_f1": 0.708,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.615,
+              "recall": 1.0,
+              "f1": 0.762,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 0.923,
+              "recall": 0.8,
+              "f1": 0.857,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.429,
+              "recall": 0.25,
+              "f1": 0.316,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              13,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              12,
+              2
+            ],
+            [
+              0,
+              8,
+              1,
+              3
+            ]
+          ],
+          "uncertain_predictions": 7
+        }
+      },
+      "0.45": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.766,
+          "macro_f1": 0.767,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.64,
+              "recall": 1.0,
+              "f1": 0.78,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.857,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.571,
+              "recall": 0.5,
+              "f1": 0.533,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              13,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              12,
+              3
+            ],
+            [
+              0,
+              8,
+              0,
+              8
+            ]
+          ],
+          "uncertain_predictions": 14
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.889,
+          "macro_f1": 0.871,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.889,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.538,
+              "recall": 1.0,
+              "f1": 0.7,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              13,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 13
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.746,
+          "macro_f1": 0.722,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.64,
+              "recall": 1.0,
+              "f1": 0.78,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.733,
+              "f1": 0.846,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.4,
+              "recall": 0.333,
+              "f1": 0.364,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              13,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              11,
+              3
+            ],
+            [
+              0,
+              8,
+              0,
+              4
+            ]
+          ],
+          "uncertain_predictions": 10
+        }
+      },
+      "0.5": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.766,
+          "macro_f1": 0.767,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.64,
+              "recall": 1.0,
+              "f1": 0.78,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.857,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.571,
+              "recall": 0.5,
+              "f1": 0.533,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              13,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              12,
+              3
+            ],
+            [
+              0,
+              8,
+              0,
+              8
+            ]
+          ],
+          "uncertain_predictions": 14
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.889,
+          "macro_f1": 0.871,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.889,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.538,
+              "recall": 1.0,
+              "f1": 0.7,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              13,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 13
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.746,
+          "macro_f1": 0.722,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.812,
+              "f1": 0.897,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.64,
+              "recall": 1.0,
+              "f1": 0.78,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.733,
+              "f1": 0.846,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.4,
+              "recall": 0.333,
+              "f1": 0.364,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              13,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              11,
+              3
+            ],
+            [
+              0,
+              8,
+              0,
+              4
+            ]
+          ],
+          "uncertain_predictions": 10
+        }
+      },
+      "0.55": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.734,
+          "macro_f1": 0.74,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.688,
+              "f1": 0.815,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.667,
+              "recall": 1.0,
+              "f1": 0.8,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.688,
+              "f1": 0.815,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.5,
+              "recall": 0.562,
+              "f1": 0.529,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              11,
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              11,
+              4
+            ],
+            [
+              0,
+              7,
+              0,
+              9
+            ]
+          ],
+          "uncertain_predictions": 18
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.833,
+          "macro_f1": 0.817,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.688,
+              "f1": 0.815,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.733,
+              "f1": 0.846,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.438,
+              "recall": 1.0,
+              "f1": 0.609,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              11,
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              11,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 16
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.729,
+          "macro_f1": 0.715,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.688,
+              "f1": 0.815,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.667,
+              "recall": 1.0,
+              "f1": 0.8,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.733,
+              "f1": 0.846,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.385,
+              "recall": 0.417,
+              "f1": 0.4,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              11,
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              11,
+              3
+            ],
+            [
+              0,
+              7,
+              0,
+              5
+            ]
+          ],
+          "uncertain_predictions": 13
+        }
+      },
+      "0.6": {
+        "all": {
+          "n": 64,
+          "accuracy": 0.75,
+          "macro_f1": 0.755,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.625,
+              "f1": 0.769,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.727,
+              "recall": 1.0,
+              "f1": 0.842,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.688,
+              "f1": 0.815,
+              "support": 16
+            },
+            "uncertain": {
+              "precision": 0.524,
+              "recall": 0.688,
+              "f1": 0.595,
+              "support": 16
+            }
+          },
+          "confusion": [
+            [
+              10,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              11,
+              4
+            ],
+            [
+              0,
+              5,
+              0,
+              11
+            ]
+          ],
+          "uncertain_predictions": 21
+        },
+        "clear_only": {
+          "n": 54,
+          "accuracy": 0.815,
+          "macro_f1": 0.8,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.625,
+              "f1": 0.769,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.733,
+              "f1": 0.846,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.412,
+              "recall": 1.0,
+              "f1": 0.583,
+              "support": 7
+            }
+          },
+          "confusion": [
+            [
+              10,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              11,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 17
+        },
+        "no_training_overlap": {
+          "n": 59,
+          "accuracy": 0.746,
+          "macro_f1": 0.739,
+          "per_class": {
+            "educational": {
+              "precision": 1.0,
+              "recall": 0.625,
+              "f1": 0.769,
+              "support": 16
+            },
+            "entertainment": {
+              "precision": 0.727,
+              "recall": 1.0,
+              "f1": 0.842,
+              "support": 16
+            },
+            "focus_support": {
+              "precision": 1.0,
+              "recall": 0.733,
+              "f1": 0.846,
+              "support": 15
+            },
+            "uncertain": {
+              "precision": 0.438,
+              "recall": 0.583,
+              "f1": 0.5,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              10,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              11,
+              3
+            ],
+            [
+              0,
+              5,
+              0,
+              7
+            ]
+          ],
+          "uncertain_predictions": 16
+        }
+      }
+    }
+  },
+  "artifact_sha256_before": {
+    "old": {
+      "bert_classifier.joblib": "1ad0f6f7cda8ff00ae3a44afc5d1352a0eecadf5b0038f6626b173a010691203",
+      "model_metadata.joblib": "e06e3de4a1ffe8552354758a62d5dcd00e193554d2222ea2d1be8c0d9eb887b5"
+    },
+    "new": {
+      "bert_classifier.joblib": "38725a2a4b9b4bc49dd8a2ff81700b24e72127e298624b2f6b63983a061595f3",
+      "model_metadata.joblib": "34cb218d00cc4d592ca9b90927210763c738e01e172caaefc5999e7e22b4a53e"
+    }
+  },
+  "artifacts_unchanged": true
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Smart Study Monitor</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header>
+    <h1>Smart Study Monitor</h1>
+    <span id="status" class="pill">…</span>
+  </header>
+
+  <section class="controls">
+    <button id="start">Start session</button>
+    <button id="pause">Pause</button>
+    <button id="resume">Resume</button>
+    <button id="stop" class="danger">Stop</button>
+  </section>
+
+  <section>
+    <h2>Current site</h2>
+    <p id="current" class="muted">Not tracking</p>
+  </section>
+
+  <section>
+    <h2>This session</h2>
+    <ul id="categories" class="bars"></ul>
+    <h3>Top sites</h3>
+    <ol id="domains" class="domains"></ol>
+  </section>
+
+  <p id="error" class="error" hidden></p>
+  <footer>
+    <span id="api" class="muted">API: checking…</span>
+    <a href="options.html" target="_blank">Settings &amp; privacy</a>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

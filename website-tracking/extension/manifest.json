@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Study Monitor - Website Tracker",
+  "version": "1.0.0",
+  "description": "Tracks time per website category during study sessions you start. Domain-level only; no page contents, keystrokes or passwords.",
+  "minimum_chrome_version": "116",
+  "permissions": ["tabs", "storage", "alarms", "idle"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "incognito": "not_allowed",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Smart Study Monitor",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}

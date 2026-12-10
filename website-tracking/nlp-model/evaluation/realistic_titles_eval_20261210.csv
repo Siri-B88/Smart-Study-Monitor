@@ -1,0 +1,65 @@
+eval_id,text,label,boundary,rationale
+EV_EDU_01,Calculus lecture,educational,false,mathematics lecture
+EV_EDU_02,Java programming tutorial,educational,false,programming tutorial
+EV_EDU_03,Python documentation,educational,false,technical documentation
+EV_EDU_04,Built-in Functions — Python 3.13 documentation,educational,false,technical documentation (real-style title)
+EV_EDU_05,Java Tutorial for Beginners - Full Course - YouTube,educational,false,programming tutorial on a video site
+EV_EDU_06,Lecture 7: Eigenvalues and Eigenvectors | Linear Algebra | MIT OpenCourseWare,educational,false,mathematics lecture
+EV_EDU_07,Introduction to limits (video) | Khan Academy,educational,false,mathematics lesson
+EV_EDU_08,Organic chemistry: SN1 vs SN2 reactions explained,educational,false,science lesson
+EV_EDU_09,Array.prototype.map() - JavaScript | MDN,educational,false,technical documentation
+EV_EDU_10,Photosynthesis - Wikipedia,educational,false,encyclopedia article on a subject
+EV_EDU_11,Data Structures and Algorithms in Java | Coursera,educational,false,course page for a specific subject
+EV_EDU_12,How to solve quadratic equations step by step,educational,false,mathematics explanation
+EV_EDU_13,Introduction to Machine Learning - Lecture Notes (PDF),educational,false,lecture notes
+EV_EDU_14,Causes of World War II - History revision notes,educational,false,history notes
+EV_EDU_15,SQL JOIN explained with examples - GeeksforGeeks,educational,false,programming tutorial
+EV_EDU_16,Newton's laws of motion - Physics 101,educational,false,science lesson
+EV_ENT_01,Instagram reels,entertainment,false,short-form recreational video
+EV_ENT_02,Top 50 Global hits playlist - YouTube Music,entertainment,false,ordinary music (guideline: music performances)
+EV_ENT_03,Funny cat compilation 2026 - YouTube,entertainment,false,comedy video
+EV_ENT_04,Official trailer - new sci-fi series season 2,entertainment,false,movie/TV trailer
+EV_ENT_05,Watch TV Shows Online | Watch Movies Online,entertainment,false,streaming home page; content words not just site name
+EV_ENT_06,Premier League highlights: Arsenal 3-1 Chelsea,entertainment,false,sports highlights
+EV_ENT_07,Celebrity couple spotted on the Cannes red carpet,entertainment,false,celebrity news
+EV_ENT_08,Minecraft survival let's play episode 12,entertainment,false,gaming video
+EV_ENT_09,Just Chatting live stream - Twitch,entertainment,false,live stream
+EV_ENT_10,Top 10 movie plot twists of all time,entertainment,false,movie listicle
+EV_ENT_11,r/funny - the funniest memes this week,entertainment,false,meme forum
+EV_ENT_12,Dance challenge trend compilation - TikTok,entertainment,false,short-form video
+EV_ENT_13,Chill pop hits playlist - Spotify,entertainment,false,ordinary music (not focus audio)
+EV_ENT_14,Movie review: the summer's biggest superhero blockbuster,entertainment,false,movie review
+EV_ENT_15,Play free online racing games,entertainment,false,games
+EV_ENT_16,Stand-up comedy special full show,entertainment,false,comedy
+EV_FOC_01,Pomodoro study timer,focus_support,false,Pomodoro timer (NOTE: exact text also in training data)
+EV_FOC_02,Pomofocus - Pomodoro timer for study and work,focus_support,false,Pomodoro timer
+EV_FOC_03,Today - My tasks | Todoist,focus_support,false,task manager
+EV_FOC_04,Weekly study planner,focus_support,false,study planner
+EV_FOC_05,Google Calendar - Week of December 7 2026,focus_support,true,calendar/schedule; productivity tool but not study-specific
+EV_FOC_06,Forest: stay focused and be present,focus_support,false,focus app
+EV_FOC_07,Anki - flashcard review session,focus_support,false,boundary rule 1: spaced-repetition tool manages studying
+EV_FOC_08,lofi hip hop radio - beats to relax/study to,focus_support,false,boundary rule 2: background focus audio
+EV_FOC_09,Exam revision tracker - Notion,focus_support,false,study tracker
+EV_FOC_10,Semester assignments board - Trello,focus_support,false,task board
+EV_FOC_11,Habit tracker - daily study streak,focus_support,false,productivity tracker
+EV_FOC_12,Rain sounds for concentration - 3 hours,focus_support,false,boundary rule 2: background focus audio
+EV_FOC_13,Focus mode - website blocker settings,focus_support,false,focus tool
+EV_FOC_14,Exam countdown timer,focus_support,false,study timer
+EV_FOC_15,Assignment deadlines - to-do list,focus_support,false,task manager
+EV_FOC_16,Time blocking planner for students,focus_support,false,study planner
+EV_UNC_01,WhatsApp Web,uncertain,true,site name only (rule 2); messaging has no category; domain override handles this site
+EV_UNC_02,YouTube Music,uncertain,true,site name only (rule 2); home page content unknown
+EV_UNC_03,Online shopping for electronics and clothing,uncertain,true,shopping: no matching category in taxonomy
+EV_UNC_04,Your shopping cart - 3 items,uncertain,true,shopping: no matching category in taxonomy
+EV_UNC_05,Order confirmation #48213,uncertain,true,shopping: no matching category in taxonomy
+EV_UNC_06,"Breaking news, world news and video",uncertain,true,general news home: no matching category (celebrity/sports news would be entertainment)
+EV_UNC_07,Parliament passes new budget bill - World news,uncertain,true,general news article: no matching category
+EV_UNC_08,best laptop deals - Google Search,uncertain,true,search results page (dataset labels 'Search results' uncertain)
+EV_UNC_09,weather tomorrow - Google Search,uncertain,true,search results page
+EV_UNC_10,New Tab,uncertain,false,boundary rule 3: no-content page
+EV_UNC_11,Untitled,uncertain,false,boundary rule 3: no-content page
+EV_UNC_12,404 Not Found,uncertain,false,boundary rule 3: no-content page
+EV_UNC_13,Sign in - Google Accounts,uncertain,false,boundary rule 3: sign-in wall
+EV_UNC_14,Inbox - Outlook,uncertain,false,email inbox (dataset labels 'Inbox (3)' uncertain)
+EV_UNC_15,Loading...,uncertain,false,boundary rule 3: no-content page
+EV_UNC_16,Access denied,uncertain,false,boundary rule 3: no-content page

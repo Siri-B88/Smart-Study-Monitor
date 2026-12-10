@@ -1,0 +1,5 @@
+text,label,source_type,source_name,source_id,group_id,reviewed,notes
+chatgpt.com,educational,manual,domain_override_examples,MAN_DOMAIN_CHATGPT_001,domain_chatgpt,true,User-approved domain category example
+instagram.com,entertainment,manual,domain_override_examples,MAN_DOMAIN_INSTAGRAM_001,domain_instagram,true,User-approved domain category example
+whatsapp.com,entertainment,manual,domain_override_examples,MAN_DOMAIN_WHATSAPP_001,domain_whatsapp,true,User-approved domain category example
+youtube.com,entertainment,manual,domain_override_examples,MAN_DOMAIN_YOUTUBE_001,domain_youtube,true,User-approved domain category example

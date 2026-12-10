@@ -1,0 +1,106 @@
+{
+  "test_examples": 47,
+  "test_groups": 32,
+  "accuracy": 0.979,
+  "macro_f1": 0.978,
+  "weighted_f1": 0.979,
+  "accuracy_95ci": [
+    0.929,
+    1.0
+  ],
+  "macro_f1_95ci": [
+    0.926,
+    1.0
+  ],
+  "per_class": {
+    "educational": {
+      "precision": 0.909,
+      "recall": 1.0,
+      "f1": 0.952,
+      "support": 10
+    },
+    "entertainment": {
+      "precision": 1.0,
+      "recall": 0.923,
+      "f1": 0.96,
+      "support": 13
+    },
+    "focus_support": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "uncertain": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 11
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "educational",
+      "entertainment",
+      "focus_support",
+      "uncertain"
+    ],
+    "rows_true_cols_pred": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        13,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        11
+      ]
+    ]
+  },
+  "accuracy_by_source_type": {
+    "manual": 1.0,
+    "public": 0.875,
+    "synthetic": 1.0
+  },
+  "confidence_threshold": 0.3,
+  "low_confidence_fraction": 0.0,
+  "accuracy_when_confident": 0.979,
+  "nearest_train_cosine": {
+    "mean": 0.778,
+    "max": 0.934
+  },
+  "misclassified": [
+    {
+      "source_id": "PUB_MLW_41094",
+      "text": "Album Review: Tom Rogerson with Brian Eno - Finding Shore / Releases / Releases // Drowned In Sound",
+      "label": "entertainment",
+      "predicted": "educational",
+      "confidence": 0.4740000069141388,
+      "source_type": "public"
+    }
+  ],
+  "latency": {
+    "mean_ms": 33.7,
+    "p50_ms": 31.9,
+    "p95_ms": 44.6,
+    "device": "cpu",
+    "requests": 60
+  },
+  "classifier_artifact_kb": 31.6,
+  "bert_weights_note": "bert-base-uncased (~420 MB) is loaded from the Hugging Face cache, not stored in saved_models/"
+}
