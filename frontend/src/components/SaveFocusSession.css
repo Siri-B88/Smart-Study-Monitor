@@ -1,0 +1,83 @@
+
+.focus-save-card {
+  background: #f4effa;
+  border: 1px solid #e4d9f0;
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 25px;
+  color: #594570;
+}
+
+.focus-save-card h3 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.focus-save-card p {
+  font-size: 13px;
+  color: #817293;
+  line-height: 1.7;
+}
+
+.focus-save-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.focus-save-actions button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  flex: 1;
+  padding: 13px 18px;
+  min-height: 45px;
+}
+
+.focus-save-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.focus-save-privacy {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  color: #817293;
+  font-size: 12px;
+}
+
+.focus-save-privacy svg {
+  color: #9276ce;
+  flex-shrink: 0;
+}
+
+.focus-save-success {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 24px;
+  margin-top: 20px;
+  border-radius: 18px;
+  background: #e5f2e9;
+  color: #527661;
+}
+
+.focus-save-success svg {
+  flex-shrink: 0;
+}
+
+.focus-save-success h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.focus-save-success p {
+  margin: 0;
+  font-size: 12px;
+}

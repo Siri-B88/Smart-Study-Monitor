@@ -1,0 +1,39 @@
+
+{
+  "manifest_version": 3,
+
+  "name": "Focus - AI Website Classifier",
+
+  "version": "2.0.0",
+
+  "description": "Smart Study AI-powered public website classification.",
+
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+
+  "externally_connectable": {
+    "matches": [
+      "http://localhost/*",
+      "http://127.0.0.1/*"
+    ]
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_title": "Focus AI",
+    "default_popup": "popup.html"
+  },
+
+  "incognito": "not_allowed"
+}

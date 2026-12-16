@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Focus AI</title>
+
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <div>
+      <h1>focus.</h1>
+      <p>Smart Study Monitor</p>
+    </div>
+
+    <span id="active-status" class="status">
+      Inactive
+    </span>
+
+  </header>
+
+
+  <!-- DISCONNECTED ACCOUNT -->
+
+  <section id="disconnected" class="card" hidden>
+
+    <h2>Connect Smart Study</h2>
+
+    <p class="muted">
+      Connect through your Student Dashboard.
+      No additional login required.
+    </p>
+
+    <button id="open-dashboard">
+      Open Smart Study
+    </button>
+
+  </section>
+
+
+  <!-- CONNECTED ACCOUNT -->
+
+  <section id="connected" hidden>
+
+    <div class="connection">
+
+      <span class="status-dot"></span>
+
+      <span id="welcome">
+        Connected to Smart Study
+      </span>
+
+    </div>
+
+
+    <!-- ANALYSIS CONTROLS -->
+
+    <section class="card">
+
+      <h2>Page Analysis</h2>
+
+      <p class="muted">
+        Opening Focus on a supported public webpage
+        automatically activates AI classification.
+      </p>
+
+      <div class="control-row">
+
+        <button id="pause-button"
+                class="secondary"
+                disabled>
+          Pause
+        </button>
+
+        <button id="stop-button"
+                class="danger"
+                disabled>
+          Stop
+        </button>
+
+      </div>
+
+      <button id="start-button" hidden>
+        Restart Analysis
+      </button>
+
+    </section>
+
+
+    <!-- CURRENT WEBSITE -->
+
+    <section class="card" id="website-card" hidden>
+
+      <div class="section-label">
+        CURRENT WEBSITE
+      </div>
+
+      <div class="website-heading">
+
+        <div id="website-icon"
+             class="website-icon">
+
+          W
+
+        </div>
+
+        <div class="website-details">
+
+          <h2 id="website-name">—</h2>
+
+          <p id="website-domain">—</p>
+
+        </div>
+
+      </div>
+
+      <p id="page-title"
+         class="page-title">
+      </p>
+
+      <div id="category" class="category">
+        Analyzing...
+      </div>
+
+      <div class="detail-row">
+
+        <span>AI Confidence</span>
+
+        <strong id="confidence">—</strong>
+
+      </div>
+
+      <div class="progress-track">
+
+        <div id="confidence-bar"></div>
+
+      </div>
+
+      <details>
+
+        <summary>Classification probabilities</summary>
+
+        <div id="probabilities"></div>
+
+      </details>
+
+      <div class="detail-row">
+
+        <span>Inference latency</span>
+
+        <strong id="latency">—</strong>
+
+      </div>
+
+      <div class="detail-row">
+
+        <span>Processing device</span>
+
+        <strong id="device">—</strong>
+
+      </div>
+
+    </section>
+
+
+    <!-- PERSONAL SESSION -->
+
+    <section class="card">
+
+      <h2>Personal Study Session</h2>
+
+      <div id="session-timer" class="timer">
+
+        00:00:00
+
+      </div>
+
+      <p id="session-category"
+         class="muted session-label">
+
+        No active session
+
+      </p>
+
+
+      <!-- EDUCATIONAL -->
+
+      <div class="category-duration">
+
+        <div class="detail-row">
+
+          <span>Educational</span>
+
+          <strong id="educational-time">
+            00:00:00
+          </strong>
+
+        </div>
+
+        <div class="duration-track">
+
+          <div id="educational-bar"
+               class="duration-fill educational-fill">
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ENTERTAINMENT -->
+
+      <div class="category-duration">
+
+        <div class="detail-row">
+
+          <span>Entertainment</span>
+
+          <strong id="entertainment-time">
+            00:00:00
+          </strong>
+
+        </div>
+
+        <div class="duration-track">
+
+          <div id="entertainment-bar"
+               class="duration-fill entertainment-fill">
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOCUS SUPPORT -->
+
+      <div class="category-duration">
+
+        <div class="detail-row">
+
+          <span>Focus Support</span>
+
+          <strong id="focus_support-time">
+            00:00:00
+          </strong>
+
+        </div>
+
+        <div class="duration-track">
+
+          <div id="focus_support-bar"
+               class="duration-fill focus-fill">
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- UNCERTAIN -->
+
+      <div class="category-duration">
+
+        <div class="detail-row">
+
+          <span>Uncertain</span>
+
+          <strong id="uncertain-time">
+            00:00:00
+          </strong>
+
+        </div>
+
+        <div class="duration-track">
+
+          <div id="uncertain-bar"
+               class="duration-fill uncertain-fill">
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="muted">
+
+        This personal session timer runs while
+        the analysis interface remains open.
+
+      </p>
+       <!-- AUTO SAVE SETTINGS -->
+
+<div class="autosave-container">
+
+  <label class="autosave-option">
+
+    <input
+      type="checkbox"
+      id="auto-save-toggle"
+    >
+
+    <span>Automatically save completed sessions</span>
+
+  </label>
+
+  <p class="muted">
+    Save category duration summaries to your
+    personal dashboard when you stop a session.
+  </p>
+
+  <div id="autosave-status" role="status">
+    Auto-save disabled
+  </div>
+
+</div>
+      <button id="reset-button"
+              class="secondary">
+
+        Reset Session
+
+      </button>
+      <!-- SESSION STORAGE -->
+
+<section id="save-session-card" class="save-session-card" hidden>
+
+  <h3>Save Personal Session</h3>
+
+  <p class="muted">
+    Review and save your completed category duration summary
+    to your personal Smart Study dashboard.
+  </p>
+
+  <div class="detail-row">
+    <span>Total duration</span>
+    <strong id="save-session-duration">00:00:00</strong>
+  </div>
+
+  <button id="save-session-button">
+    Save Session
+  </button>
+
+  <button id="discard-session-button" class="secondary">
+    Discard Session
+  </button>
+
+  <p id="save-session-message" role="status"></p>
+
+</section>
+    </section>
+
+
+    <!-- MODEL INFORMATION -->
+
+    <section class="model-card">
+
+      <strong>AI Classification Engine</strong>
+
+      <p>Frozen BERT + Logistic Regression</p>
+
+      <div class="tags">
+
+        <span>BERT Base</span>
+
+        <span>768 Features</span>
+
+        <span>4 Categories</span>
+
+      </div>
+
+    </section>
+
+
+    <!-- DASHBOARD -->
+
+    <button id="dashboard-button"
+            class="secondary">
+
+      Open Smart Study Dashboard
+
+    </button>
+
+  </section>
+
+
+  <!-- STATUS AND ERRORS -->
+
+  <p id="status-message"
+     role="status">
+  </p>
+
+
+  <footer>
+
+    Public webpage analysis · Student controlled
+
+    <br>
+
+    No background browsing history collection.
+
+  </footer>
+
+  <script src="popup.js"></script>
+
+</body>
+
+</html>

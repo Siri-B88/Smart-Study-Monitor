@@ -1,0 +1,553 @@
+
+/* ==========================================
+   STUDY JOURNEY
+========================================== */
+
+.study-journey {
+  width: 100%;
+  min-width: 0;
+  color: #594570;
+  margin-top: 24px;
+}
+
+.study-journey * {
+  box-sizing: border-box;
+}
+
+.journey-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.journey-heading > svg {
+  color: #9276ce;
+}
+
+.journey-eyebrow {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #9276ce;
+}
+
+.journey-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.journey-heading p {
+  font-size: 14px;
+  color: #817293;
+}
+
+
+/* ==========================================
+   LEVEL CARD
+========================================== */
+
+.journey-level-card {
+  padding: 32px;
+  background: linear-gradient(
+    120deg,
+    #e8def7,
+    #f0e8fa
+  );
+  border-radius: 24px;
+  margin-bottom: 24px;
+}
+
+.journey-level-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.journey-level-header span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #8068ad;
+}
+
+.journey-level-header h2 {
+  font-size: 39px;
+  margin: 15px 0 8px;
+}
+
+.journey-level-header p {
+  font-size: 17px;
+  color: #8068ad;
+}
+
+.journey-level-icon {
+  width: 105px;
+  height: 105px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d9c9ed;
+  color: #8068ad;
+  border: 4px solid #f5effa;
+  border-radius: 50%;
+}
+
+.journey-xp-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0 12px;
+  font-size: 13px;
+}
+
+.journey-xp-track {
+  height: 14px;
+  border-radius: 20px;
+  background: #d9caed;
+  overflow: hidden;
+}
+
+.journey-xp-track > div {
+  background: linear-gradient(
+    90deg,
+    #ac91df,
+    #9276ce
+  );
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.8s ease;
+}
+
+.journey-level-caption {
+  font-size: 11px;
+  color: #8068ad;
+  margin-top: 12px;
+}
+
+
+/* ==========================================
+   METRICS
+========================================== */
+
+.journey-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.journey-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.journey-metric.mint {
+  background: #e3f1e7;
+  color: #527661;
+}
+
+.journey-metric.lavender {
+  background: #eae1f8;
+  color: #8068ad;
+}
+
+.journey-metric.peach {
+  background: #fff0d9;
+  color: #a8834e;
+}
+
+.journey-metric.rose {
+  background: #f6e5ee;
+  color: #a36b85;
+}
+
+.journey-metric strong {
+  font-size: 30px;
+}
+
+.journey-metric span {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* ==========================================
+   GENERAL PANELS
+========================================== */
+
+.journey-panel {
+  background: #ffffff;
+  border: 1px solid #eee7f4;
+  border-radius: 23px;
+  padding: 26px;
+  margin-bottom: 25px;
+}
+
+.journey-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-bottom: 23px;
+}
+
+.journey-panel-heading > svg {
+  color: #9276ce;
+  flex-shrink: 0;
+}
+
+.journey-panel-heading h3 {
+  font-size: 19px;
+  margin: 0 0 7px;
+  color: #67517f;
+}
+
+.journey-panel-heading p {
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+  color: #817293;
+}
+
+
+/* ==========================================
+   ADVENTURE MAP
+========================================== */
+
+.journey-adventure-map {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  background: #dcebd5;
+}
+
+.journey-car {
+  pointer-events: none;
+}
+
+.journey-map-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  color: #8068ad;
+  font-size: 12px;
+}
+
+.journey-map-footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+
+/* ==========================================
+   ACHIEVEMENT COLLECTION
+========================================== */
+
+.journey-badge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.journey-badge {
+  padding: 25px 15px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  border: 1px solid transparent;
+}
+
+.journey-badge.earned {
+  background: #f0e8fa;
+  color: #8068ad;
+  border-color: #e2d5f1;
+}
+
+.journey-badge.locked {
+  background: #f5f3f8;
+  color: #a097ad;
+  border-color: #ebe6f0;
+}
+
+.journey-badge-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5d8f5;
+}
+
+.journey-badge.locked .journey-badge-icon {
+  background: #e9e5ef;
+}
+
+.journey-badge h4 {
+  font-size: 15px;
+  margin: 7px 0 0;
+}
+
+.journey-badge p {
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.journey-badge-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: auto;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+}
+
+.journey-badge.earned .journey-badge-status {
+  background: #e0f0e4;
+  color: #527661;
+}
+
+.journey-badge.locked .journey-badge-status {
+  background: #eae6ef;
+}
+
+
+/* ==========================================
+   PERSONAL MILESTONES
+========================================== */
+
+.journey-milestones {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.journey-milestone {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #f8f5fc;
+  border-radius: 16px;
+  border: 1px solid #ece4f4;
+}
+
+.journey-milestone-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 13px;
+  background: #eae1f8;
+  color: #9276ce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.journey-milestone-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.journey-milestone-content h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.journey-milestone-content p {
+  margin: 0 0 13px;
+  font-size: 11px;
+  color: #817293;
+}
+
+.journey-milestone-content span {
+  display: block;
+  margin-top: 8px;
+  color: #817293;
+  font-size: 10px;
+}
+
+.milestone-progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 20px;
+  background: #e5dcee;
+  overflow: hidden;
+}
+
+.milestone-progress-track > div {
+  height: 100%;
+  background: #84b49b;
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+
+/* ==========================================
+   XP RULES
+========================================== */
+
+.journey-xp-rules {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.journey-xp-rules > div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 13px;
+  background: #f4effa;
+  color: #8068ad;
+}
+
+.journey-xp-rules > div > svg {
+  flex-shrink: 0;
+}
+
+.journey-xp-rules span {
+  flex: 1;
+  font-size: 13px;
+}
+
+.journey-xp-rules strong {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+
+/* ==========================================
+   ENCOURAGEMENT
+========================================== */
+
+.journey-encouragement {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 24px;
+  background: #e5f2e9;
+  color: #527661;
+  border-radius: 20px;
+}
+
+.journey-encouragement svg {
+  flex-shrink: 0;
+}
+
+.journey-encouragement h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+
+.journey-encouragement p {
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* ==========================================
+   LOADING
+========================================== */
+
+.journey-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  gap: 10px;
+  text-align: center;
+  color: #9276ce;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1100px) {
+
+  .journey-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .journey-badge-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .journey-level-card {
+    padding: 20px;
+  }
+
+  .journey-level-header h2 {
+    font-size: 30px;
+  }
+
+  .journey-level-icon {
+    width: 75px;
+    height: 75px;
+  }
+
+  .journey-level-icon svg {
+    width: 42px;
+    height: 42px;
+  }
+
+  .journey-metric {
+    padding: 17px;
+  }
+
+  .journey-metric strong {
+    font-size: 24px;
+  }
+
+  .journey-panel {
+    padding: 17px;
+  }
+
+  .journey-milestone {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .journey-badge {
+    padding: 18px 10px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .journey-car,
+  .journey-xp-track > div,
+  .milestone-progress-track > div {
+    transition: none;
+  }
+
+}

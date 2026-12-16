@@ -1,0 +1,430 @@
+
+/* ==========================================
+   PARENT REPORTS DASHBOARD
+========================================== */
+
+.pr-container {
+  width: 100%;
+  min-width: 0;
+  margin: 28px 0;
+  color: #594570;
+}
+
+.pr-container * {
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.pr-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.pr-header h2 {
+  margin: 0 0 8px;
+  font-size: 27px;
+  font-weight: 700;
+  color: #594570;
+}
+
+.pr-muted {
+  color: #817293;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.pr-refresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #eae1f8;
+  color: #8068ad;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pr-refresh:hover {
+  background: #ded3ee;
+}
+
+/* PERIOD FILTERS */
+
+.pr-periods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 7px;
+  background: #eee8f4;
+  border-radius: 14px;
+  margin-bottom: 22px;
+}
+
+.pr-period {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  background: transparent;
+  color: #817293;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pr-period:hover {
+  background: #e5dcf5;
+}
+
+.pr-period.active {
+  background: #9276ce;
+  color: white;
+}
+
+/* CUSTOM DATE FILTER */
+
+.pr-date-range {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.pr-date-range label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pr-date-range input {
+  padding: 12px;
+  background: white;
+  border: 1px solid #ded3ee;
+  border-radius: 10px;
+  color: #594570;
+  font-family: inherit;
+}
+
+/* METRIC CARDS */
+
+.pr-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    4, minmax(0, 1fr)
+  );
+  gap: 18px;
+  margin: 24px 0;
+}
+
+.pr-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 23px;
+  min-height: 170px;
+  border-radius: 20px;
+  border: 1px solid rgba(130, 106, 173, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.pr-metric:hover {
+  transform: translateY(-3px);
+}
+
+.pr-metric svg {
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.65);
+  color: #8068ad;
+}
+
+.pr-metric span {
+  font-size: 13px;
+  color: #71617f;
+}
+
+.pr-metric strong {
+  font-size: 27px;
+  font-weight: 700;
+  color: #594570;
+  overflow-wrap: anywhere;
+}
+
+/* GENERAL REPORT CARDS */
+
+.pr-card {
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #eee8f4;
+  border-radius: 21px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 18px
+    rgba(89, 69, 112, 0.04);
+}
+
+.pr-card h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  color: #594570;
+}
+
+.pr-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #817293;
+}
+
+/* DAILY ACTIVITY CHART */
+
+.pr-chart {
+  max-height: 420px;
+  overflow-y: auto;
+  padding: 5px 3px;
+}
+
+.pr-chart-item {
+  margin: 20px 0;
+  padding: 12px;
+  background: #faf8fd;
+  border-radius: 12px;
+}
+
+.pr-chart-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.pr-chart-label strong {
+  color: #594570;
+}
+
+.pr-chart-label span {
+  color: #8068ad;
+  font-weight: 600;
+}
+
+.pr-track {
+  width: 100%;
+  height: 13px;
+  background: #eee8f4;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.pr-fill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #b29ade,
+    #9276ce
+  );
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.pr-chart-item small {
+  display: block;
+  margin-top: 9px;
+  color: #817293;
+  font-size: 11px;
+}
+
+/* SESSION SUMMARY */
+
+.pr-detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #eee8f4;
+  font-size: 13px;
+}
+
+.pr-detail:last-child {
+  border-bottom: none;
+}
+
+.pr-detail strong {
+  color: #8068ad;
+}
+
+/* SHARING INFORMATION */
+
+.pr-privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 22px;
+  background: #e3f1e7;
+  border: 1px solid #d5e8db;
+  color: #527661;
+  border-radius: 18px;
+  margin-bottom: 22px;
+}
+
+.pr-privacy svg {
+  flex-shrink: 0;
+}
+
+.pr-privacy p {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ERROR MESSAGE */
+
+.pr-error {
+  padding: 16px;
+  background: #f7e2e8;
+  color: #ad4444;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1200px) {
+  .pr-metrics-grid {
+    grid-template-columns: repeat(
+      2, minmax(0, 1fr)
+    );
+  }
+}
+
+@media (max-width: 600px) {
+  .pr-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pr-card {
+    padding: 17px;
+  }
+
+  .pr-period {
+    padding: 10px 12px;
+  }
+
+  .pr-header h2 {
+    font-size: 22px;
+  }
+
+  .pr-metric {
+    min-height: 145px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pr-container * {
+    transition: none !important;
+  }
+}
+
+/* ==========================================
+   ORIGINAL VERTICAL STUDY PROGRESS CHART
+========================================== */
+
+.pr-vertical-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px 15px 15px;
+  overflow-x: auto;
+}
+
+.pr-vertical-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  min-width: 85px;
+  gap: 10px;
+}
+
+.pr-bar-value {
+  font-size: 13px;
+  font-weight: 600;
+  color: #817293;
+  white-space: nowrap;
+}
+
+.pr-vertical-track {
+  position: relative;
+  height: 190px;
+  width: 65px;
+  background: #eee8f7;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.pr-vertical-fill {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  background: linear-gradient(
+    180deg,
+    #b39ae6,
+    #9276ce
+  );
+
+  border-radius: 18px;
+
+  transition: height 0.4s ease;
+}
+
+.pr-bar-day {
+  font-size: 13px;
+  color: #594570;
+}
+
+.pr-bar-date {
+  font-size: 11px;
+  color: #817293;
+}
+
+.pr-bar-sessions {
+  font-size: 10px;
+  color: #817293;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+
+  .pr-vertical-chart {
+    gap: 15px;
+    padding: 20px 8px;
+  }
+
+  .pr-vertical-track {
+    width: 48px;
+    height: 150px;
+  }
+
+  .pr-vertical-column {
+    min-width: 65px;
+  }
+
+}

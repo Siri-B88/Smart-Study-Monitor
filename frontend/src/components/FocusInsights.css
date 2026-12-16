@@ -1,0 +1,204 @@
+
+.focus-insights {
+  width: 100%;
+  margin-top: 25px;
+  color: #594570;
+}
+
+.focus-insights-heading {
+  margin-bottom: 20px;
+}
+
+.focus-insights-heading > span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #9276ce;
+  font-weight: 700;
+}
+
+.focus-insights-heading h2 {
+  margin: 10px 0;
+  font-size: 27px;
+}
+
+.focus-insights-heading p {
+  color: #817293;
+  font-size: 13px;
+}
+
+
+/* METRIC CARDS */
+
+.insight-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.insight-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 22px;
+  border-radius: 20px;
+  gap: 14px;
+  min-width: 0;
+}
+
+.insight-metric.lavender {
+  background: #eae1f8;
+  color: #8068ad;
+}
+
+.insight-metric.peach {
+  background: #fff0d9;
+  color: #a8834e;
+}
+
+.insight-metric.mint {
+  background: #e3f1e7;
+  color: #527661;
+}
+
+.insight-metric.rose {
+  background: #f6e5ee;
+  color: #a36b85;
+}
+
+.insight-metric strong {
+  font-size: 25px;
+  overflow-wrap: anywhere;
+}
+
+.insight-metric span {
+  font-size: 12px;
+}
+
+
+/* BREAKDOWN CARD */
+
+.insight-breakdown {
+  background: #ffffff;
+  padding: 25px;
+  margin-top: 20px;
+  border: 1px solid #eee7f4;
+  border-radius: 20px;
+}
+
+.insight-breakdown h3 {
+  font-size: 17px;
+  margin: 0 0 20px;
+}
+
+.insight-progress-track {
+  display: flex;
+  width: 100%;
+  height: 20px;
+  background: #eee8f4;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.insight-no-phone {
+  background: #78ad92;
+}
+
+.insight-phone {
+  background: #e6b484;
+}
+
+.insight-unknown {
+  background: #b5adbf;
+}
+
+.insight-progress-track > div {
+  transition: width 0.3s ease;
+}
+
+
+/* LEGEND */
+
+.insight-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.insight-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.insight-legend strong {
+  margin-left: auto;
+}
+
+.legend-mint,
+.legend-peach,
+.legend-grey {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+.legend-mint {
+  background: #78ad92;
+}
+
+.legend-peach {
+  background: #e6b484;
+}
+
+.legend-grey {
+  background: #b5adbf;
+}
+
+
+/* PRIVACY INFORMATION */
+
+.insight-privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px;
+  background: #f2ecf8;
+  color: #817293;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.insight-privacy svg {
+  flex-shrink: 0;
+}
+
+.insight-privacy p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+  .insight-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .insight-metric {
+    padding: 15px;
+  }
+
+  .insight-metric strong {
+    font-size: 19px;
+  }
+
+}

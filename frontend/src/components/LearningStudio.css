@@ -1,0 +1,492 @@
+
+/* ==========================================
+   INTERACTIVE LEARNING STUDIO
+========================================== */
+
+.learning-studio {
+  width: 100%;
+  min-width: 0;
+  color: #594570;
+  background: #fcfaff;
+  border: 1px solid #e9dff4;
+  border-radius: 22px;
+  padding: 22px;
+  margin: 15px 0;
+}
+
+.learning-studio * {
+  box-sizing: border-box;
+}
+
+.studio-header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #9276ce;
+  margin-bottom: 20px;
+}
+
+.studio-header h3 {
+  font-size: 17px;
+  color: #594570;
+  margin: 0 0 5px;
+}
+
+.studio-header p {
+  font-size: 12px;
+  color: #9383a6;
+  margin: 0;
+}
+
+.studio-count {
+  margin-left: auto;
+  background: #eee5fa;
+  color: #8068ad;
+  padding: 7px 12px;
+  border-radius: 25px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.studio-progress {
+  height: 8px;
+  overflow: hidden;
+  background: #e8dff2;
+  border-radius: 20px;
+}
+
+.studio-progress > div {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #b7a0e5,
+    #9276ce
+  );
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.studio-progress-label {
+  font-size: 11px;
+  color: #9383a6;
+  text-align: right;
+  margin: 9px 0 20px;
+}
+
+
+/* ==========================================
+   FLASHCARD FACE
+========================================== */
+
+.flashcard-face {
+  border: none;
+  width: 100%;
+  min-height: 280px;
+  border-radius: 24px;
+  padding: 32px 25px;
+  background: linear-gradient(
+    135deg,
+    #e5d9f7,
+    #f0e9fc
+  );
+  color: #7862ae;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.flashcard-face:hover {
+  transform: translateY(-3px);
+}
+
+.flashcard-face.answer-face {
+  background: linear-gradient(
+    135deg,
+    #dceee2,
+    #edf7ef
+  );
+  color: #527661;
+}
+
+.flashcard-face h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  line-height: 1.6;
+  margin: 0;
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+
+.flashcard-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.flashcard-hint {
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+
+/* ==========================================
+   NAVIGATION BUTTONS
+========================================== */
+
+.studio-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.learning-studio button:not(.flashcard-face):not(.quiz-option) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  border: 1px solid #e2d8ef;
+  border-radius: 11px;
+  padding: 12px 15px;
+  background: #f4effa;
+  color: #8068ad;
+  cursor: pointer;
+}
+
+.learning-studio button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.studio-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  margin-top: 15px;
+}
+
+.learning-studio .studio-primary {
+  background: #9276ce !important;
+  color: white !important;
+  border-color: #9276ce !important;
+}
+
+.learning-studio .studio-secondary {
+  background: #fff4e5 !important;
+  color: #a8834e !important;
+  border-color: #f0e1c9 !important;
+}
+
+
+/* ==========================================
+   SOURCE REFERENCES
+========================================== */
+
+.studio-source {
+  background: #ffffff90;
+  border: 1px solid #e8e0ef;
+  border-radius: 10px;
+  margin-top: 13px;
+  padding: 12px;
+}
+
+.studio-source summary {
+  font-size: 11px;
+  color: #8068ad;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.studio-source summary svg {
+  vertical-align: middle;
+  margin-right: 7px;
+}
+
+.studio-source p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #756780;
+}
+
+
+/* ==========================================
+   QUIZ WORKSPACE
+========================================== */
+
+.quiz-studio {
+  background: #fffcf7;
+  border-color: #eee3d0;
+}
+
+.quiz-studio .studio-header {
+  color: #ac8550;
+}
+
+.quiz-studio .studio-header h3 {
+  color: #795f40;
+}
+
+.quiz-studio .studio-count {
+  background: #f5e9d5;
+  color: #ac8550;
+}
+
+.quiz-studio .studio-progress {
+  background: #eee4d5;
+}
+
+.quiz-studio .studio-progress > div {
+  background: linear-gradient(
+    90deg,
+    #e1c492,
+    #bd965c
+  );
+}
+
+.quiz-question {
+  padding: 20px;
+  background: #f8efdf;
+  color: #795f40;
+  border-radius: 16px;
+  margin: 18px 0;
+}
+
+.quiz-question > span {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.quiz-question h3 {
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 13px 0 0;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 12px;
+}
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  border: 1px solid #e8dece;
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 15px;
+  text-align: left;
+  font-family: inherit;
+  font-size: 13px;
+  color: #685b49;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.quiz-option > span:nth-child(2) {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.quiz-option:hover {
+  background: #fcf5e8;
+}
+
+.quiz-option.selected {
+  background: #f1e4ce;
+  border-color: #c6a371;
+  color: #795f40;
+}
+
+.option-letter {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  background: #f5eddf;
+  color: #a8834e;
+  border-radius: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+
+/* ==========================================
+   COMPLETION AND RESULTS
+========================================== */
+
+.studio-completed,
+.quiz-result {
+  padding: 35px 20px;
+  border-radius: 20px;
+  background: #e6f3e9;
+  color: #527661;
+  text-align: center;
+  margin: 15px 0;
+}
+
+.studio-completed h2,
+.quiz-result h2 {
+  font-family: Georgia, serif;
+  margin: 16px 0;
+}
+
+.quiz-result h2 {
+  font-size: 48px;
+}
+
+.studio-completed p,
+.quiz-result p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.studio-completed button {
+  margin-top: 15px;
+}
+
+.quiz-review {
+  display: grid;
+  gap: 15px;
+}
+
+.quiz-review-item {
+  border: 1px solid #d8e8dc;
+  background: #f0f8f1;
+  padding: 17px;
+  border-radius: 15px;
+}
+
+.quiz-review-item.incorrect {
+  background: #fff6ed;
+  border-color: #eed9bd;
+}
+
+.quiz-review-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #527661;
+}
+
+.quiz-review-item.incorrect .quiz-review-heading {
+  color: #a8834e;
+}
+
+.quiz-review-heading svg {
+  flex-shrink: 0;
+}
+
+.quiz-review-item > p {
+  font-size: 12px;
+  color: #675b71;
+  line-height: 1.7;
+}
+
+.quiz-review-item .correct-answer {
+  color: #527661;
+}
+
+.quiz-restart {
+  width: 100%;
+  margin-top: 20px;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 650px) {
+
+  .learning-studio {
+    padding: 15px;
+  }
+
+  .flashcard-face {
+    min-height: 230px;
+    padding: 20px;
+  }
+
+  .flashcard-face h3 {
+    font-size: 19px;
+  }
+
+  .studio-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-navigation {
+    justify-content: center;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .learning-studio * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}
+
+/* ==========================================
+   SAVE LEARNING PROGRESS
+========================================== */
+
+.learning-save-panel {
+  margin: 18px 0;
+  width: 100%;
+}
+
+.learning-studio .save-learning-button {
+  width: 100%;
+  min-height: 48px;
+  border-radius: 13px;
+}
+
+.learning-saved-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  background: #e4f2e7;
+  border: 1px solid #d1e7d6;
+  color: #527661;
+  padding: 18px;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.learning-saved-message svg {
+  flex-shrink: 0;
+}
+
+.learning-saved-message strong {
+  font-size: 14px;
+}
+
+.learning-saved-message p {
+  font-size: 12px;
+  margin: 7px 0 0;
+  line-height: 1.6;
+}
+
+.learning-save-error {
+  color: #a34b60;
+  font-size: 12px;
+  margin-top: 10px;
+}

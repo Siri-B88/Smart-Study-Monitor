@@ -1,0 +1,413 @@
+
+/* ==========================================
+   STUDENT REFLECTION PAGE
+========================================== */
+
+.reflection-page {
+  width: 100%;
+  min-width: 0;
+  margin-top: 24px;
+  color: #594570;
+}
+
+.reflection-page * {
+  box-sizing: border-box;
+}
+
+
+/* HEADER */
+
+.reflection-header {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 25px;
+}
+
+.reflection-header > div:nth-child(2) {
+  flex: 1;
+}
+
+.reflection-heading-icon {
+  width: 65px;
+  height: 65px;
+  background: #eae1f8;
+  border-radius: 20px;
+  color: #9276ce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.reflection-eyebrow {
+  font-size: 10px;
+  color: #9276ce;
+  letter-spacing: 1.7px;
+  font-weight: 700;
+}
+
+.reflection-header h2 {
+  font-size: 28px;
+  margin: 9px 0;
+}
+
+.reflection-header p {
+  font-size: 13px;
+  color: #817293;
+  margin: 0;
+}
+
+.reflection-refresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 12px;
+  background: #eae1f8;
+  color: #8068ad;
+  cursor: pointer;
+}
+
+
+/* GENERAL PANELS */
+
+.reflection-panel {
+  background: #ffffff;
+  border: 1px solid #eee7f4;
+  padding: 27px;
+  border-radius: 23px;
+  margin-bottom: 23px;
+}
+
+.reflection-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+.reflection-panel-heading > svg {
+  color: #9276ce;
+  flex-shrink: 0;
+}
+
+.reflection-panel-heading h3 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.reflection-panel-heading p {
+  color: #817293;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+
+/* TEXT AREA */
+
+.reflection-textarea {
+  width: 100%;
+  min-height: 150px;
+  resize: vertical;
+  border: 1px solid #e0d6ed;
+  border-radius: 15px;
+  padding: 16px;
+  background: #faf8fd;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #594570;
+  outline: none;
+}
+
+.reflection-textarea:focus {
+  border-color: #9276ce;
+  box-shadow: 0 0 0 3px #9276ce18;
+}
+
+.reflection-textarea::placeholder {
+  color: #a097ad;
+}
+
+.reflection-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.reflection-form-footer > span {
+  font-size: 12px;
+  color: #817293;
+}
+
+
+/* BUTTONS */
+
+.reflection-primary,
+.reflection-secondary,
+.reflection-delete {
+  border: none;
+  border-radius: 11px;
+  padding: 11px 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.reflection-primary {
+  background: #9276ce;
+  color: #ffffff;
+}
+
+.reflection-primary:hover {
+  background: #8063bb;
+}
+
+.reflection-secondary {
+  background: #eae1f8;
+  color: #8068ad;
+}
+
+.reflection-secondary:hover {
+  background: #e0d3f3;
+}
+
+.reflection-delete {
+  background: #f6e5ee;
+  color: #b56880;
+  margin-left: auto;
+}
+
+.reflection-delete:hover {
+  background: #efd5e1;
+}
+
+.reflection-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.reflection-page button:focus-visible,
+.reflection-select:focus-visible {
+  outline: 2px solid #8068ad;
+  outline-offset: 3px;
+}
+
+
+/* PRIVACY NOTICE */
+
+.reflection-privacy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px;
+  border-radius: 10px;
+  color: #527661;
+  background: #e5f2e9;
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+.reflection-privacy svg {
+  flex-shrink: 0;
+}
+
+
+/* REFLECTION HISTORY */
+
+.reflection-history {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reflection-item {
+  background: #faf8fd;
+  border: 1px solid #eae3f2;
+  border-radius: 17px;
+  padding: 22px;
+}
+
+.reflection-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.reflection-item-header > span {
+  font-size: 11px;
+  color: #817293;
+}
+
+.reflection-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  font-size: 11px;
+  border-radius: 20px;
+}
+
+.reflection-status.private {
+  background: #eae1f8;
+  color: #8068ad;
+}
+
+.reflection-status.shared {
+  background: #e3f1e7;
+  color: #527661;
+}
+
+.reflection-content {
+  font-size: 14px;
+  color: #594570;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 20px 0;
+}
+
+.reflection-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #eae3f2;
+}
+
+.reflection-select {
+  border: 1px solid #e0d6ed;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 11px;
+  font-family: inherit;
+  color: #594570;
+  max-width: 100%;
+}
+
+.reflection-note {
+  color: #817293;
+  font-size: 12px;
+}
+
+
+/* EMPTY STATE */
+
+.reflection-empty {
+  padding: 35px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: #9276ce;
+}
+
+.reflection-empty h4 {
+  margin: 5px 0;
+}
+
+.reflection-empty p {
+  margin: 0;
+  font-size: 13px;
+  color: #817293;
+}
+
+
+/* MESSAGES */
+
+.reflection-error,
+.reflection-success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 13px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.reflection-error {
+  background: #fce7e7;
+  color: #ad4444;
+}
+
+.reflection-success {
+  background: #e5f2e9;
+  color: #527661;
+}
+
+
+/* PRIVACY INFORMATION PANEL */
+
+.reflection-privacy-panel {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 23px;
+  border-radius: 20px;
+  background: #e5f2e9;
+  color: #527661;
+}
+
+.reflection-privacy-panel > svg {
+  flex-shrink: 0;
+}
+
+.reflection-privacy-panel h3 {
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+
+.reflection-privacy-panel p {
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+  .reflection-header h2 {
+    font-size: 22px;
+  }
+
+  .reflection-heading-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .reflection-panel {
+    padding: 17px;
+  }
+
+  .reflection-item {
+    padding: 15px;
+  }
+
+  .reflection-form-footer {
+    flex-wrap: wrap;
+  }
+
+  .reflection-actions {
+    flex-wrap: wrap;
+  }
+
+}
